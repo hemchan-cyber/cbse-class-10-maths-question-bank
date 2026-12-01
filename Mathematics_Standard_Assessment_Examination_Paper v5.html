@@ -1,0 +1,1917 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="dashboard">
+  <meta name="design-style" content="briefing">
+  <title>CBSE Class 10 Mathematics (Standard) — 5-Year Question Bank &amp; Formula Hub (2021–2025)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      /* Briefing light palette */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --on-secondary: #ffffff;
+      --tertiary: #785008;
+      --tertiary-container: #f5e6c4;
+      --error: #b42318;
+      --error-container: #fdecea;
+      --on-error: #ffffff;
+      --positive: #1f6f4a;
+      --positive-container: #e4f3ec;
+      --warning: #9a5b00;
+      --focus: #1f4e5f;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Fonts */
+      --font-headline: 'Source Serif 4', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+      --font-label: 'Geist Mono', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+      --badge-radius: 2px;
+
+      /* Effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+
+      /* Type scale (Dashboard/Explorer) */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.35rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+    }
+
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --background: #121417;
+      --surface-container-low: #181b1f;
+      --surface-container: #20242a;
+      --surface-container-high: #2a3038;
+      --on-surface: #f2f0ea;
+      --on-surface-variant: #a6acb5;
+      --outline: #f2f0ea;
+      --outline-variant: #2c313a;
+      --primary: #f2f0ea;
+      --on-primary: #121417;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #7cc4e8;
+      --on-secondary: #121417;
+      --tertiary: #f2b705;
+      --tertiary-container: #332a14;
+      --error: #ff7b72;
+      --error-container: #3a1a1a;
+      --on-error: #121417;
+      --positive: #56d39b;
+      --positive-container: #143326;
+      --warning: #f2b705;
+      --focus: #7cc4e8;
+      --data-1: #7cc4e8;
+      --data-2: #f2b705;
+      --data-3: #56d39b;
+      --data-4: #ff8e7a;
+      --data-context: #3b424d;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      transition: background-color var(--dur-short) var(--ease-in-out), color var(--dur-short) var(--ease-in-out);
+    }
+    header { position: static !important; }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-lg);
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4 {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      margin: 0;
+      color: var(--on-surface);
+    }
+    p { margin: 0; }
+    var { font-style: italic; font-family: var(--font-headline); }
+
+    /* Dossier bar */
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .dossier-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.6875rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      display: inline-block;
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Header & controls */
+    .masthead {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .masthead-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+    .masthead-title {
+      font-size: var(--display-size);
+      line-height: 1.08;
+      max-width: 28ch;
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      color: var(--secondary);
+      max-width: 65ch;
+      line-height: 1.45;
+    }
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    /* Navigation bar */
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: var(--space-sm) 0;
+      border-top: var(--card-border);
+      border-bottom: var(--card-border);
+    }
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--card-border);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.875rem;
+      text-decoration: none;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-link:hover {
+      background: var(--surface-container);
+      border-color: var(--outline);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .btn:hover { background: var(--surface-container-high); }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .btn-primary:hover { opacity: 0.9; background: var(--primary); }
+    .btn-sm {
+      min-height: 36px;
+      padding: var(--space-xs) var(--space-sm);
+      font-size: 0.8125rem;
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .figure-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--on-surface-variant);
+    }
+    .figure-value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: clamp(1.625rem, 1.3rem + 0.9vw, 2.125rem);
+      line-height: 1.1;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--on-surface);
+    }
+    .figure-note {
+      font-size: 0.8125rem;
+      color: var(--secondary);
+      font-weight: 500;
+    }
+
+    /* Progress bar inside KPI */
+    .progress-track {
+      height: 6px;
+      background: var(--surface-container-high);
+      border-radius: var(--badge-radius);
+      overflow: hidden;
+      margin-top: var(--space-xs);
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--data-3);
+      width: 0%;
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Distribution strip */
+    .dist-panel {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: center;
+    }
+    .dist-bars {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .dist-row {
+      display: grid;
+      grid-template-columns: 70px minmax(0, 1fr) 44px;
+      align-items: center;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+    }
+    .dist-track {
+      height: 10px;
+      background: var(--surface-container);
+      border-radius: var(--badge-radius);
+      overflow: hidden;
+    }
+    .dist-bar {
+      height: 100%;
+      background: var(--data-1);
+      border-radius: var(--badge-radius);
+    }
+    .dist-bar-gold { background: var(--data-2); }
+
+    /* Section headings */
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      margin-bottom: var(--space-md);
+    }
+    .section-title {
+      font-size: var(--headline-size);
+      line-height: 1.15;
+    }
+    .section-sub {
+      color: var(--on-surface-variant);
+      max-width: 65ch;
+      font-size: 0.9375rem;
+    }
+
+    /* Formula Revision Hub */
+    .formula-layout {
+      display: grid;
+      grid-template-columns: 290px minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .chapter-sidebar {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .chapter-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .ch-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      border: 1px solid transparent;
+      border-radius: var(--rounded);
+      background: transparent;
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 500;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .ch-btn:hover { background: var(--surface-container-high); }
+    .ch-btn.is-active {
+      background: var(--surface-container-low);
+      border-color: var(--outline-variant);
+      font-weight: 700;
+      color: var(--secondary);
+      box-shadow: inset 3px 0 0 var(--primary-container);
+    }
+    .ch-num {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--secondary);
+      flex-shrink: 0;
+    }
+    .ch-count {
+      font-family: var(--font-label);
+      font-size: 0.6875rem;
+      color: var(--on-surface-variant);
+      background: var(--surface-container-high);
+      padding: 2px 6px;
+      border-radius: var(--badge-radius);
+      flex-shrink: 0;
+    }
+
+    .formula-stage {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+    .formula-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--card-border);
+    }
+    .formula-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .formula-item {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .formula-name {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--secondary);
+      font-weight: 600;
+    }
+    .formula-math {
+      font-family: var(--font-headline);
+      font-size: 1.0625rem;
+      font-weight: 600;
+      color: var(--on-surface);
+      padding: var(--space-xs) 0;
+      line-height: 1.7;
+    }
+    .formula-note {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Theorem callout & trig table */
+    .theorem-box {
+      background: var(--surface-container);
+      border-left: 4px solid var(--primary-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .theorem-title {
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.9375rem;
+      color: var(--on-surface);
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+    }
+    table.ref-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+    }
+    table.ref-table th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-align: center;
+      padding: var(--space-sm);
+      background: var(--surface-container);
+      border-bottom: var(--section-rule);
+      color: var(--on-surface);
+    }
+    table.ref-table td {
+      padding: var(--space-sm);
+      text-align: center;
+      border-bottom: var(--card-border);
+      font-variant-numeric: tabular-nums;
+    }
+    table.ref-table td:first-child, table.ref-table th:first-child {
+      text-align: left;
+      font-weight: 600;
+      padding-left: var(--space-md);
+    }
+    table.ref-table tr.is-highlighted td {
+      background: var(--tertiary-container);
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+
+    /* Fraction & square root formatting */
+    .frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      margin: 0 2px;
+      font-size: 0.88em;
+      line-height: 1.1;
+    }
+    .frac > span:first-child {
+      border-bottom: 1.25px solid currentColor;
+      padding: 0 3px 1px;
+    }
+    .frac > span:last-child {
+      padding: 1px 3px 0;
+    }
+    .sqrt {
+      border-top: 1.25px solid currentColor;
+      padding: 0 2px;
+      display: inline-block;
+      line-height: 1.15;
+    }
+
+    /* Filter Console */
+    .filter-panel {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-top: var(--section-rule);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .filter-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+    }
+    .text-input, .select-input {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      width: 100%;
+    }
+    .text-input:focus-visible, .select-input:focus-visible {
+      border-color: var(--focus);
+    }
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      min-height: 38px;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .chip:hover { background: var(--surface-container); }
+    .chip.is-selected {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      border-color: var(--secondary);
+    }
+    .chip-gold.is-selected {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--primary-container);
+    }
+
+    .results-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding: var(--space-sm) 0;
+      border-bottom: var(--card-border);
+    }
+
+    /* Question Cards */
+    .q-list {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-md);
+    }
+    .q-card-wrap { container-type: inline-size; }
+    .q-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      transition: border-color var(--dur-micro) var(--ease-out);
+    }
+    .q-card.is-revised {
+      border-left: 4px solid var(--positive);
+    }
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .q-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .badge {
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: var(--badge-radius);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .badge-year {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .badge-marks {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .badge-ch {
+      background: var(--tertiary-container);
+      color: var(--tertiary);
+    }
+    .q-stem {
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--on-surface);
+      font-weight: 500;
+    }
+    .q-stem table {
+      margin-top: var(--space-sm);
+      border-collapse: collapse;
+      font-size: 0.875rem;
+      width: 100%;
+      max-width: 620px;
+    }
+    .q-stem th, .q-stem td {
+      border: var(--card-border);
+      padding: var(--space-xs) var(--space-sm);
+      text-align: center;
+    }
+    .q-stem th { background: var(--surface-container); font-family: var(--font-label); font-size: 0.75rem; }
+
+    /* MCQ interactive options */
+    .mcq-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .mcq-opt {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--card-border);
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .mcq-opt:hover { background: var(--surface-container); }
+    .mcq-opt.is-correct {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      font-weight: 600;
+    }
+    .mcq-opt.is-wrong {
+      background: var(--error-container);
+      border-color: var(--error);
+    }
+    .opt-key {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.8125rem;
+      color: var(--secondary);
+      flex-shrink: 0;
+    }
+
+    .q-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: var(--card-border);
+    }
+    .revise-btn.is-done {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--positive);
+    }
+
+    /* Expandable solution */
+    .solution-drawer {
+      display: none;
+      background: var(--surface-container);
+      border-left: 4px solid var(--secondary);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .solution-drawer.is-open { display: flex; }
+    .sol-heading {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--secondary);
+      font-weight: 600;
+    }
+    .sol-steps {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .sol-steps li {
+      line-height: 1.65;
+      color: var(--on-surface);
+    }
+    .sol-answer {
+      margin-top: var(--space-xs);
+      padding-top: var(--space-xs);
+      border-top: var(--card-border);
+      font-weight: 700;
+      color: var(--positive);
+    }
+
+    /* Empty state */
+    .empty-state {
+      background: var(--surface-container);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: var(--section-rule);
+      padding: var(--space-lg) 0 var(--space-xl);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+    .footer-brand {
+      font-family: var(--font-label);
+      font-weight: 600;
+      letter-spacing: var(--label-tracking);
+      color: var(--on-surface);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+    }
+
+    @media (max-width: 900px) {
+      .formula-layout { grid-template-columns: minmax(0, 1fr); }
+      .dist-panel { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .page-grid { padding: var(--space-md); gap: var(--space-lg); }
+      .formula-stage, .filter-panel, .q-card { padding: var(--space-md); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <!-- HEADER -->
+    <header class="masthead">
+      <div class="dossier-bar">
+        <div class="dossier-left">
+          <span class="dossier-pill">CBSE CLASS 10 · CODE 041</span>
+          <span class="dossier-meta">MATHEMATICS STANDARD · EXAM ARCHIVE 2021–2025</span>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="btn btn-sm" id="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark and light theme">
+            <span id="theme-icon" aria-hidden="true">&#9790;</span>
+            <span id="theme-label">Dark Mode</span>
+          </button>
+          <button type="button" class="btn btn-sm" id="reset-progress-btn" onclick="handleResetProgress(this)">Reset Progress</button>
+        </div>
+      </div>
+
+      <div class="masthead-top">
+        <div>
+          <h1 class="masthead-title">5-Year Solved Question Bank &amp; Formula Revision Hub</h1>
+          <p class="standfirst">Complete board examination archive across 2021, 2022, 2023, 2024, and 2025 — paired with interactive chapter-wise formulas, theorems, and step-by-step solutions.</p>
+        </div>
+      </div>
+
+      <nav class="quick-nav" aria-label="Section navigation">
+        <a class="nav-link" href="#overview-section">01 · Exam Overview</a>
+        <a class="nav-link" href="#formula-section">02 · Formula Revision (All 14 Chapters)</a>
+        <a class="nav-link" href="#bank-section">03 · Interactive Question Bank</a>
+      </nav>
+    </header>
+
+    <!-- SECTION 1: OVERVIEW KPI & DISTRIBUTION -->
+    <section id="overview-section" aria-labelledby="overview-heading">
+      <div class="dossier-bar">
+        <div class="dossier-left">
+          <span class="dossier-pill">01 · OVERVIEW</span>
+          <span class="dossier-meta">5 BOARD YEARS · 14 NCERT CHAPTERS</span>
+        </div>
+      </div>
+      <div class="section-header">
+        <h2 class="section-title" id="overview-heading">Archive Coverage &amp; Revision Tracker</h2>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="figure-card">
+          <span class="figure-label">Solved Questions</span>
+          <span class="figure-value" id="kpi-total">0</span>
+          <span class="figure-note">De-duplicated across 2021–2025</span>
+        </div>
+        <div class="figure-card">
+          <span class="figure-label">Chapters Covered</span>
+          <span class="figure-value">14 / 14</span>
+          <span class="figure-note">Full Class 10 Standard syllabus</span>
+        </div>
+        <div class="figure-card">
+          <span class="figure-label">Mark Tiers</span>
+          <span class="figure-value">1M – 5M</span>
+          <span class="figure-note">MCQs, Short, Case Study &amp; Long</span>
+        </div>
+        <div class="figure-card">
+          <span class="figure-label">Your Revision Progress</span>
+          <span class="figure-value" id="kpi-revised">0%</span>
+          <span class="figure-note" id="kpi-revised-sub">0 of 0 questions marked revised</span>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="kpi-progress-bar"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dist-panel" style="margin-top: var(--space-md);">
+        <div>
+          <span class="figure-label">Questions by Examination Year</span>
+          <div class="dist-bars" id="year-dist-bars" style="margin-top: var(--space-sm);"></div>
+        </div>
+        <div>
+          <span class="figure-label">Questions by Mark Allocation</span>
+          <div class="dist-bars" id="marks-dist-bars" style="margin-top: var(--space-sm);"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: COMPLETE FORMULA REVISION HUB -->
+    <section id="formula-section" aria-labelledby="formula-heading">
+      <div class="dossier-bar">
+        <div class="dossier-left">
+          <span class="dossier-pill">02 · FORMULA REVISION</span>
+          <span class="dossier-meta">IDENTITIES · STANDARD VALUES · THEOREMS</span>
+        </div>
+      </div>
+      <div class="section-header">
+        <h2 class="section-title" id="formula-heading">Chapter-wise Formula &amp; Theorem Dossier</h2>
+        <p class="section-sub">Select any of the 14 Class 10 Mathematics chapters to revise essential formulas, standard trigonometric angles, and key board theorems such as the Basic Proportionality Theorem.</p>
+      </div>
+
+      <div class="formula-layout">
+        <aside class="chapter-sidebar" aria-label="Chapter formula selector">
+          <div class="field-group">
+            <label class="field-label" for="formula-search">Filter Chapters or Formulas</label>
+            <input type="search" id="formula-search" class="text-input" placeholder="e.g. quadratic, Thales, sec…" oninput="filterFormulaChapters(this.value)">
+          </div>
+          <div class="chapter-list" id="formula-chapter-list"></div>
+        </aside>
+
+        <div class="formula-stage" id="formula-stage" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INTERACTIVE FILTERABLE QUESTION BANK -->
+    <section id="bank-section" aria-labelledby="bank-heading">
+      <div class="dossier-bar">
+        <div class="dossier-left">
+          <span class="dossier-pill">03 · QUESTION BANK</span>
+          <span class="dossier-meta">MULTI-FILTER · STEP-BY-STEP SOLUTIONS</span>
+        </div>
+      </div>
+      <div class="section-header">
+        <h2 class="section-title" id="bank-heading">Interactive 5-Year Solved Question Bank</h2>
+        <p class="section-sub">Combine single or multiple exam years, chapters, and mark weights. Click any MCQ option to check your answer immediately, or expand the algebraic solution.</p>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter-row">
+          <div class="field-group">
+            <span class="field-label">Exam Years (Select One or Multiple)</span>
+            <div class="chip-group" id="year-filter-chips"></div>
+          </div>
+          <div class="field-group">
+            <span class="field-label">Mark Types (Select One or Multiple)</span>
+            <div class="chip-group" id="marks-filter-chips"></div>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <span class="field-label">Chapters (Select One or Multiple — Leave Clear for All)</span>
+          <div class="chip-group" id="chapter-filter-chips"></div>
+        </div>
+
+        <div class="filter-row">
+          <div class="field-group">
+            <label class="field-label" for="q-search">Search Question Text or Topic</label>
+            <input type="search" id="q-search" class="text-input" placeholder="Search e.g. rhombus, HCF, irrational, circus tent, median…" oninput="setSearchQuery(this.value)">
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="q-status-filter">Revision Status</label>
+            <select id="q-status-filter" class="select-input" onchange="setStatusFilter(this.value)">
+              <option value="all">All Questions</option>
+              <option value="unrevised">Unrevised Only</option>
+              <option value="revised">Marked Revised Only</option>
+            </select>
+          </div>
+          <div class="field-group" style="flex-direction: row; align-items: end; gap: var(--space-sm);">
+            <button type="button" class="btn" onclick="clearAllFilters()">Clear All Filters</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="results-toolbar">
+        <span class="dossier-meta" id="results-count-label">Showing 0 questions</span>
+        <div class="header-actions">
+          <button type="button" class="btn btn-sm" onclick="toggleAllVisibleSolutions(true)">Expand All Solutions</button>
+          <button type="button" class="btn btn-sm" onclick="toggleAllVisibleSolutions(false)">Collapse All Solutions</button>
+        </div>
+      </div>
+
+      <div class="q-list" id="question-list" style="margin-top: var(--space-md);"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div>
+        <strong>CBSE Class 10 Mathematics Standard (2021–2025)</strong> · Compiled from solved board &amp; sample papers across 2021, 2022, 2023, 2024, and 2025.
+      </div>
+      <div class="footer-brand">DEVELOPED BY HEM'T ART</div>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    // =========================================================================
+    // 1. CHAPTERS & COMPLETE FORMULA REVISION DATA (ALL 14 CHAPTERS)
+    // =========================================================================
+    const CHAPTERS = [
+      {
+        id: 'ch1', num: 1, name: 'Real Numbers',
+        summary: `Prime factorisation, HCF & LCM relations, terminating decimals, and irrationality proofs.`,
+        formulas: [
+          { name: `Fundamental Theorem of Arithmetic`, math: `Every composite number = unique product of primes`, note: `Order of prime factors does not matter.` },
+          { name: `HCF & LCM Identity`, math: `HCF(<var>a</var>, <var>b</var>) &times; LCM(<var>a</var>, <var>b</var>) = <var>a</var> &times; <var>b</var>`, note: `Valid for any two positive integers a and b (not three).` },
+          { name: `Prime Power Method`, math: `HCF = lowest powers; LCM = highest powers`, note: `Least prime = 2; least composite = 4.` },
+          { name: `Divisibility & Terminating Decimals`, math: `Prime <var>p</var> | <var>a</var><sup>2</sup> &rArr; <var>p</var> | <var>a</var>; Terminating &hArr; denom = 2<sup><var>n</var></sup>5<sup><var>m</var></sup>`, note: `Numbers ending in 0 must contain both 2 and 5 as prime factors.` }
+        ],
+        theorem: {
+          title: `Core Board Proof: Irrationality of &radic;<span class="sqrt">5</span> or &radic;<span class="sqrt">3</span> (Proof by Contradiction)`,
+          steps: [
+            `Assume &radic;<span class="sqrt">p</span> is rational, so &radic;<span class="sqrt">p</span> = <span class="frac"><span><var>a</var></span><span><var>b</var></span></span> where <var>a</var>, <var>b</var> are co-prime integers (<var>b</var> &ne; 0).`,
+            `Square both sides: <var>a</var><sup>2</sup> = <var>p</var><var>b</var><sup>2</sup>, so <var>p</var> divides <var>a</var><sup>2</sup> and hence <var>p</var> divides <var>a</var>.`,
+            `Write <var>a</var> = <var>p</var><var>c</var>; substituting gives <var>b</var><sup>2</sup> = <var>p</var><var>c</var><sup>2</sup>, so <var>p</var> divides <var>b</var> as well.`,
+            `This contradicts co-primality of <var>a</var> and <var>b</var>. Therefore &radic;<span class="sqrt">p</span> is irrational.`
+          ]
+        }
+      },
+      {
+        id: 'ch2', num: 2, name: 'Polynomials',
+        summary: `Zeroes of linear, quadratic, and cubic polynomials, and relationship with coefficients.`,
+        formulas: [
+          { name: `Degree & Maximum Zeroes`, math: `Polynomial of degree <var>n</var> has at most <var>n</var> real zeroes`, note: `Geometrically equals x-intercepts of y = p(x).` },
+          { name: `Sum of Zeroes (Quadratic)`, math: `&alpha; + &beta; = &minus;<span class="frac"><span><var>b</var></span><span><var>a</var></span></span>`, note: `For p(x) = ax² + bx + c, a ≠ 0.` },
+          { name: `Product of Zeroes (Quadratic)`, math: `&alpha;&beta; = <span class="frac"><span><var>c</var></span><span><var>a</var></span></span>`, note: `Reciprocal zeroes imply &alpha;&beta; = 1 (so c = a).` },
+          { name: `Forming a Quadratic Polynomial`, math: `<var>p</var>(<var>x</var>) = <var>k</var>[<var>x</var><sup>2</sup> &minus; (&alpha; + &beta;)<var>x</var> + &alpha;&beta;]`, note: `Useful symmetric identity: &alpha;² + &beta;² = (&alpha; + &beta;)² &minus; 2&alpha;&beta;.` }
+        ]
+      },
+      {
+        id: 'ch3', num: 3, name: 'Pair of Linear Equations',
+        summary: `Graphical and algebraic consistency conditions for systems in two variables.`,
+        formulas: [
+          { name: `Unique Solution (Intersecting)`, math: `<span class="frac"><span><var>a</var><sub>1</sub></span><span><var>a</var><sub>2</sub></span></span> &ne; <span class="frac"><span><var>b</var><sub>1</sub></span><span><var>b</var><sub>2</sub></span></span>`, note: `Consistent system with exactly one solution.` },
+          { name: `Infinitely Many (Coincident)`, math: `<span class="frac"><span><var>a</var><sub>1</sub></span><span><var>a</var><sub>2</sub></span></span> = <span class="frac"><span><var>b</var><sub>1</sub></span><span><var>b</var><sub>2</sub></span></span> = <span class="frac"><span><var>c</var><sub>1</sub></span><span><var>c</var><sub>2</sub></span></span>`, note: `Consistent and dependent lines.` },
+          { name: `No Solution (Parallel)`, math: `<span class="frac"><span><var>a</var><sub>1</sub></span><span><var>a</var><sub>2</sub></span></span> = <span class="frac"><span><var>b</var><sub>1</sub></span><span><var>b</var><sub>2</sub></span></span> &ne; <span class="frac"><span><var>c</var><sub>1</sub></span><span><var>c</var><sub>2</sub></span></span>`, note: `Inconsistent system.` },
+          { name: `Axis-Parallel Lines`, math: `<var>x</var> = <var>a</var> &perp; <var>y</var> = <var>b</var>`, note: `Always intersect orthogonally at point (a, b).` }
+        ]
+      },
+      {
+        id: 'ch4', num: 4, name: 'Quadratic Equations',
+        summary: `Standard form, factorisation, quadratic formula, and discriminant nature of roots.`,
+        formulas: [
+          { name: `Standard Form & Quadratic Formula`, math: `<var>x</var> = <span class="frac"><span>&minus;<var>b</var> &plusmn; &radic;<span class="sqrt"><var>b</var><sup>2</sup> &minus; 4<var>a</var><var>c</var></span></span><span>2<var>a</var></span></span>`, note: `For ax² + bx + c = 0 where a ≠ 0.` },
+          { name: `Discriminant`, math: `<var>D</var> = <var>b</var><sup>2</sup> &minus; 4<var>a</var><var>c</var>`, note: `Determines whether roots are real or non-real.` },
+          { name: `Equal & Real Roots`, math: `<var>D</var> = 0 &rArr; <var>b</var><sup>2</sup> = 4<var>a</var><var>c</var> &rArr; <var>a</var><var>c</var> = <span class="frac"><span><var>b</var><sup>2</sup></span><span>4</span></span>`, note: `Both roots equal to −b / (2a).` },
+          { name: `Distinct vs No Real Roots`, math: `<var>D</var> &gt; 0: 2 distinct real; <var>D</var> &lt; 0: no real roots`, note: `Check sign of D before solving.` }
+        ]
+      },
+      {
+        id: 'ch5', num: 5, name: 'Arithmetic Progressions',
+        summary: `n-th term from start and end, common difference, and sum of first n terms.`,
+        formulas: [
+          { name: `n-th Term from Start`, math: `<var>a</var><sub><var>n</var></sub> = <var>a</var> + (<var>n</var> &minus; 1)<var>d</var>`, note: `a = first term, d = common difference (aₙ − aₙ₋₁).` },
+          { name: `n-th Term from End`, math: `<var>a</var><sub>end</sub> = <var>l</var> &minus; (<var>n</var> &minus; 1)<var>d</var>`, note: `Where l is the last term of the finite AP.` },
+          { name: `Sum of First n Terms`, math: `<var>S</var><sub><var>n</var></sub> = <span class="frac"><span><var>n</var></span><span>2</span></span>[2<var>a</var> + (<var>n</var> &minus; 1)<var>d</var>] = <span class="frac"><span><var>n</var></span><span>2</span></span>(<var>a</var> + <var>l</var>)`, note: `Use second form whenever first and last terms are known.` },
+          { name: `3 Symmetric Terms & Relation`, math: `(<var>a</var> &minus; <var>d</var>), <var>a</var>, (<var>a</var> + <var>d</var>); <var>a</var><sub><var>n</var></sub> = <var>S</var><sub><var>n</var></sub> &minus; <var>S</var><sub><var>n</var>&minus;1</sub>`, note: `Sum of 3 consecutive AP terms immediately gives 3a.` }
+        ]
+      },
+      {
+        id: 'ch6', num: 6, name: 'Triangles',
+        summary: `Basic Proportionality Theorem (Thales), similarity criteria (AA, SAS, SSS), and area ratios.`,
+        formulas: [
+          { name: `Basic Proportionality Theorem (BPT)`, math: `<var>DE</var> &parallel; <var>BC</var> &rArr; <span class="frac"><span><var>AD</var></span><span><var>DB</var></span></span> = <span class="frac"><span><var>AE</var></span><span><var>EC</var></span></span>`, note: `Converse also holds true for line dividing sides proportionally.` },
+          { name: `Similarity Criteria`, math: `AA (or AAA), SAS, SSS similarity`, note: `Corresponding angles equal; corresponding sides proportional.` },
+          { name: `Altitudes & Sides of Similar Triangles`, math: `<span class="frac"><span><var>AM</var></span><span><var>PN</var></span></span> = <span class="frac"><span><var>AB</var></span><span><var>PQ</var></span></span> = <span class="frac"><span><var>BC</var></span><span><var>QR</var></span></span> = <span class="frac"><span><var>AC</var></span><span><var>PR</var></span></span>`, note: `Ratio of corresponding altitudes/medians equals ratio of sides.` },
+          { name: `Ratio of Areas`, math: `<span class="frac"><span>ar(&Delta;<var>ABC</var>)</span><span>ar(&Delta;<var>PQR</var>)</span></span> = (<span class="frac"><span><var>AB</var></span><span><var>PQ</var></span></span>)<sup>2</sup>`, note: `Square of the ratio of corresponding sides or altitudes.` }
+        ],
+        theorem: {
+          title: `Thales Theorem (Basic Proportionality Theorem — Frequently Tested 5-Mark Proof)`,
+          steps: [
+            `<strong>Statement:</strong> If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio.`,
+            `<strong>Construction:</strong> In &Delta;ABC with DE &parallel; BC, join BE and CD, and draw EF &perp; AB and DG &perp; AC.`,
+            `<strong>Ratio 1:</strong> ar(&Delta;ADE) / ar(&Delta;BDE) = (&frac12; &times; AD &times; EF) / (&frac12; &times; DB &times; EF) = AD / DB.`,
+            `<strong>Ratio 2:</strong> ar(&Delta;ADE) / ar(&Delta;DEC) = (&frac12; &times; AE &times; DG) / (&frac12; &times; EC &times; DG) = AE / EC.`,
+            `<strong>Conclusion:</strong> Since &Delta;BDE and &Delta;DEC lie on the same base DE between parallels DE &parallel; BC, ar(&Delta;BDE) = ar(&Delta;DEC). Thus AD / DB = AE / EC.`
+          ]
+        }
+      },
+      {
+        id: 'ch7', num: 7, name: 'Coordinate Geometry',
+        summary: `Distance formula, origin distance, section formula, midpoint, and centroid.`,
+        formulas: [
+          { name: `Distance Formula`, math: `<var>d</var> = &radic;<span class="sqrt">(<var>x</var><sub>2</sub> &minus; <var>x</var><sub>1</sub>)<sup>2</sup> + (<var>y</var><sub>2</sub> &minus; <var>y</var><sub>1</sub>)<sup>2</sup></span>`, note: `From origin (0, 0): d = √(x² + y²).` },
+          { name: `Distance from Axes`, math: `From x-axis = |<var>y</var>|; from y-axis = |<var>x</var>|`, note: `Perpendicular distance is always non-negative.` },
+          { name: `Section Formula (Ratio m : n)`, math: `<var>P</var>(<var>x</var>, <var>y</var>) = (<span class="frac"><span><var>m</var><var>x</var><sub>2</sub> + <var>n</var><var>x</var><sub>1</sub></span><span><var>m</var> + <var>n</var></span></span>, <span class="frac"><span><var>m</var><var>y</var><sub>2</sub> + <var>n</var><var>y</var><sub>1</sub></span><span><var>m</var> + <var>n</var></span></span>)`, note: `For ratio k : 1, substitute m = k and n = 1.` },
+          { name: `Midpoint & Centroid`, math: `<var>M</var> = (<span class="frac"><span><var>x</var><sub>1</sub>+<var>x</var><sub>2</sub></span><span>2</span></span>, <span class="frac"><span><var>y</var><sub>1</sub>+<var>y</var><sub>2</sub></span><span>2</span></span>); <var>G</var> = (<span class="frac"><span>&Sigma;<var>x</var></span><span>3</span></span>, <span class="frac"><span>&Sigma;<var>y</var></span><span>3</span></span>)`, note: `In a parallelogram, midpoint of AC = midpoint of BD.` }
+        ]
+      },
+      {
+        id: 'ch8', num: 8, name: 'Introduction to Trigonometry',
+        summary: `Trigonometric ratios, reciprocal identities, Pythagorean identities, and standard angle values.`,
+        formulas: [
+          { name: `Pythagorean Identity I`, math: `sin<sup>2</sup>&theta; + cos<sup>2</sup>&theta; = 1`, note: `sin²θ = 1 − cos²θ; cos²θ = 1 − sin²θ.` },
+          { name: `Pythagorean Identity II`, math: `sec<sup>2</sup>&theta; &minus; tan<sup>2</sup>&theta; = 1`, note: `(sec θ − tan θ)(sec θ + tan θ) = 1.` },
+          { name: `Pythagorean Identity III`, math: `cosec<sup>2</sup>&theta; &minus; cot<sup>2</sup>&theta; = 1`, note: `Valid for 0° < θ ≤ 90°.` },
+          { name: `Quotient & Reciprocal Ratios`, math: `tan&theta; = <span class="frac"><span>sin&theta;</span><span>cos&theta;</span></span>, cot&theta; = <span class="frac"><span>cos&theta;</span><span>sin&theta;</span></span>, cosec&theta; = <span class="frac"><span>1</span><span>sin&theta;</span></span>`, note: `Also sec θ = 1 / cos θ.` }
+        ],
+        trigTable: true
+      },
+      {
+        id: 'ch9', num: 9, name: 'Applications of Trigonometry',
+        summary: `Heights and distances using angles of elevation and depression in right-angled triangles.`,
+        formulas: [
+          { name: `Angle of Elevation`, math: `tan&theta; = <span class="frac"><span>Height (Opposite)</span><span>Horizontal Distance (Adjacent)</span></span>`, note: `Observer looks upward from horizontal line of sight.` },
+          { name: `Angle of Depression`, math: `Angle of Depression = Alternate Angle of Elevation`, note: `Observer looks downward; parallel lines give equal alternate angles.` },
+          { name: `Sine & Cosine Links`, math: `sin&theta; = <span class="frac"><span>Opposite</span><span>Hypotenuse</span></span>, cos&theta; = <span class="frac"><span>Adjacent</span><span>Hypotenuse</span></span>`, note: `Used for kite strings, ladders, and slant lines.` },
+          { name: `Standard Surd Approximations`, math: `&radic;<span class="sqrt">3</span> &approx; 1.732, &radic;<span class="sqrt">2</span> &approx; 1.414`, note: `Use exact CBSE prompt values when specified.` }
+        ]
+      },
+      {
+        id: 'ch10', num: 10, name: 'Circles',
+        summary: `Tangent perpendicularity theorem, equal tangent lengths from an external point, and cyclic quadrilaterals.`,
+        formulas: [
+          { name: `Tangent &perp; Radius`, math: `<var>OA</var> &perp; Tangent <var>XY</var> at point of contact <var>A</var>`, note: `Forms a 90° angle at the point of contact.` },
+          { name: `Equal External Tangents`, math: `<var>PA</var> = <var>PB</var>`, note: `Lengths of tangents drawn from an external point P to a circle are equal.` },
+          { name: `Angle Bisector & Supplementary Property`, math: `&ang;<var>APO</var> = &ang;<var>BPO</var>; &ang;<var>APB</var> + &ang;<var>AOB</var> = 180&deg;`, note: `Line OP bisects both the angle between tangents and central angle.` },
+          { name: `Concentric Circle Chord`, math: `Chord <var>AB</var> = 2&radic;<span class="sqrt"><var>R</var><sup>2</sup> &minus; <var>r</var><sup>2</sup></span>`, note: `Radius perpendicular to chord bisects the chord.` }
+        ]
+      },
+      {
+        id: 'ch11', num: 11, name: 'Areas Related to Circles',
+        summary: `Circumference, area of circle, arc length, sector area, and segment area.`,
+        formulas: [
+          { name: `Circle Area & Circumference`, math: `<var>A</var> = &pi;<var>r</var><sup>2</sup>, <var>C</var> = 2&pi;<var>r</var>`, note: `Semicircle perimeter = πr + 2r.` },
+          { name: `Length of an Arc`, math: `<var>l</var> = <span class="frac"><span>&theta;</span><span>360&deg;</span></span> &times; 2&pi;<var>r</var>`, note: `Central angle θ in degrees.` },
+          { name: `Area of Sector`, math: `<var>A</var><sub>sector</sub> = <span class="frac"><span>&theta;</span><span>360&deg;</span></span> &times; &pi;<var>r</var><sup>2</sup> = <span class="frac"><span>1</span><span>2</span></span><var>l</var><var>r</var>`, note: `Major sector area = πr² − minor sector area.` },
+          { name: `Area of Minor Segment`, math: `<var>A</var><sub>seg</sub> = <span class="frac"><span>&theta;</span><span>360&deg;</span></span>&pi;<var>r</var><sup>2</sup> &minus; <span class="frac"><span>1</span><span>2</span></span><var>r</var><sup>2</sup>sin&theta;`, note: `Area of sector minus area of corresponding triangle.` }
+        ]
+      },
+      {
+        id: 'ch12', num: 12, name: 'Surface Areas & Volumes',
+        summary: `Volumes and surface areas of cuboids, cylinders, cones, spheres, hemispheres, and recasting conservation.`,
+        formulas: [
+          { name: `Cuboid & Cylinder`, math: `<var>V</var><sub>cuboid</sub> = <var>l</var><var>b</var><var>h</var>; <var>V</var><sub>cyl</sub> = &pi;<var>r</var><sup>2</sup><var>h</var>, CSA = 2&pi;<var>r</var><var>h</var>`, note: `Cylinder TSA = 2πr(r + h).` },
+          { name: `Cone & Slant Height`, math: `<var>V</var> = <span class="frac"><span>1</span><span>3</span></span>&pi;<var>r</var><sup>2</sup><var>h</var>, CSA = &pi;<var>r</var><var>l</var>, <var>l</var> = &radic;<span class="sqrt"><var>r</var><sup>2</sup> + <var>h</var><sup>2</sup></span>`, note: `Cone TSA = πr(r + l).` },
+          { name: `Sphere & Hemisphere`, math: `<var>V</var><sub>sph</sub> = <span class="frac"><span>4</span><span>3</span></span>&pi;<var>r</var><sup>3</sup>, TSA<sub>sph</sub> = 4&pi;<var>r</var><sup>2</sup>; TSA<sub>hemi</sub> = 3&pi;<var>r</var><sup>2</sup>`, note: `Hemisphere CSA = 2πr²; Volume = (2/3)πr³.` },
+          { name: `Melting & Recasting`, math: `<var>V</var><sub>initial</sub> = <var>n</var> &times; <var>V</var><sub>final</sub>`, note: `Total volume remains conserved on melting solids.` }
+        ]
+      },
+      {
+        id: 'ch13', num: 13, name: 'Statistics',
+        summary: `Grouped mean (direct & step-deviation), mode, median, and empirical central tendency formula.`,
+        formulas: [
+          { name: `Grouped Mean (Direct & Step-Deviation)`, math: `<var>x&#772;</var> = <span class="frac"><span>&Sigma;<var>f</var><sub><var>i</var></sub><var>x</var><sub><var>i</var></sub></span><span>&Sigma;<var>f</var><sub><var>i</var></sub></span></span> = <var>A</var> + <span class="frac"><span>&Sigma;<var>f</var><sub><var>i</var></sub><var>u</var><sub><var>i</var></sub></span><span>&Sigma;<var>f</var><sub><var>i</var></sub></span></span> &times; <var>h</var>`, note: `Zero deviation sum property: Σfᵢ(xᵢ − x̄) = 0.` },
+          { name: `Mode of Grouped Data`, math: `Mode = <var>l</var> + (<span class="frac"><span><var>f</var><sub>1</sub> &minus; <var>f</var><sub>0</sub></span><span>2<var>f</var><sub>1</sub> &minus; <var>f</var><sub>0</sub> &minus; <var>f</var><sub>2</sub></span></span>) &times; <var>h</var>`, note: `f₁ = modal class freq, f₀ = preceding, f₂ = succeeding.` },
+          { name: `Median of Grouped Data`, math: `Median = <var>l</var> + (<span class="frac"><span><var>N</var>/2 &minus; <var>cf</var></span><span><var>f</var></span></span>) &times; <var>h</var>`, note: `cf = cumulative frequency of class preceding median class.` },
+          { name: `Empirical Relationship`, math: `Mode = 3(Median) &minus; 2(Mean)`, note: `Key board MCQ formula linking the three averages.` }
+        ]
+      },
+      {
+        id: 'ch14', num: 14, name: 'Probability',
+        summary: `Classical probability definition, bounds, complementary events, coins, dice, cards, and leap years.`,
+        formulas: [
+          { name: `Classical Probability`, math: `<var>P</var>(<var>E</var>) = <span class="frac"><span>Favourable Outcomes</span><span>Total Possible Outcomes</span></span>`, note: `Assumes equally likely outcomes.` },
+          { name: `Probability Bounds`, math: `0 &le; <var>P</var>(<var>E</var>) &le; 1`, note: `Cannot be negative or greater than 1 (or > 100%).` },
+          { name: `Complementary Event`, math: `<var>P</var>(<var>E</var>) + <var>P</var>(<var>E&#772;</var>) = 1`, note: `P(not E) = 1 − P(E).` },
+          { name: `Standard Exam Benchmarks`, math: `2 coins: 4; 2 dice: 36; Deck: 52; Leap yr: 52w + 2d`, note: `53 Sundays in a leap year = 2/7; non-leap = 1/7.` }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. COMPLETE 5-YEAR QUESTION BANK (2021–2025)
+    // =========================================================================
+    const QUESTIONS = [
+      // --- 2021 ---
+      { id: '2021-1M-1', year: 2021, ch: 'ch1', marks: 1, q: `The ratio of LCM and HCF of the least composite number and the least prime number is:`, opts: [`1 : 2`, `2 : 1`, `1 : 1`, `1 : 3`], ans: 1, steps: [`Least composite number = 4 = 2<sup>2</sup>; least prime number = 2 = 2<sup>1</sup>.`, `LCM(4, 2) = 4 and HCF(4, 2) = 2.`, `Ratio = LCM : HCF = 4 : 2 = 2 : 1.`], final: `(b) 2 : 1` },
+      { id: '2021-1M-2', year: 2021, ch: 'ch3', marks: 1, q: `The value of <var>k</var> for which the lines 5<var>x</var> + 7<var>y</var> = 3 and 15<var>x</var> + 21<var>y</var> = <var>k</var> coincide is:`, opts: [`9`, `5`, `7`, `18`], ans: 0, steps: [`For coinciding lines: a<sub>1</sub>/a<sub>2</sub> = b<sub>1</sub>/b<sub>2</sub> = c<sub>1</sub>/c<sub>2</sub>.`, `5/15 = 7/21 = 3/<var>k</var> &rArr; 1/3 = 3/<var>k</var> &rArr; <var>k</var> = 9.`], final: `(a) 9` },
+      { id: '2021-1M-3', year: 2021, ch: 'ch7', marks: 1, q: `A girl walks 200 m towards East and then 150 m towards North. The distance of the girl from the starting point is:`, opts: [`350 m`, `250 m`, `300 m`, `225 m`], ans: 1, steps: [`Apply Pythagoras' theorem in the right-angled triangle: <var>D</var> = &radic;<span class="sqrt">200<sup>2</sup> + 150<sup>2</sup></span>.`, `<var>D</var> = &radic;<span class="sqrt">40000 + 22500</span> = &radic;<span class="sqrt">62500</span> = 250 m.`], final: `(b) 250 m` },
+      { id: '2021-1M-4', year: 2021, ch: 'ch6', marks: 1, q: `The lengths of the diagonals of a rhombus are 24 cm and 32 cm. The altitude of the rhombus is:`, opts: [`12 cm`, `12.8 cm`, `19 cm`, `19.2 cm`], ans: 3, steps: [`Area of rhombus = &frac12; &times; d<sub>1</sub> &times; d<sub>2</sub> = &frac12; &times; 24 &times; 32 = 384 cm<sup>2</sup>.`, `Side of rhombus = &radic;<span class="sqrt">(24/2)<sup>2</sup> + (32/2)<sup>2</sup></span> = &radic;<span class="sqrt">12<sup>2</sup> + 16<sup>2</sup></span> = 20 cm.`, `Area = Base &times; Altitude &rArr; 384 = 20 &times; <var>h</var> &rArr; <var>h</var> = 384 / 20 = 19.2 cm.`], final: `(d) 19.2 cm` },
+      { id: '2021-1M-5', year: 2021, ch: 'ch14', marks: 1, q: `Two fair coins are tossed. What is the probability of getting at most one head?`, opts: [`3/4`, `1/4`, `1/2`, `3/8`], ans: 0, steps: [`Sample space S = {HH, HT, TH, TT}, total = 4.`, `Favourable outcomes (at most one head) = {HT, TH, TT}, count = 3.`, `<var>P</var> = 3 / 4.`], final: `(a) 3/4` },
+      { id: '2021-1M-6', year: 2021, ch: 'ch6', marks: 1, q: `&Delta;ABC &sim; &Delta;PQR. If AM and PN are altitudes and AB<sup>2</sup> : PQ<sup>2</sup> = 4 : 9, then AM : PN =`, opts: [`16 : 81`, `4 : 9`, `3 : 2`, `2 : 3`], ans: 3, steps: [`Ratio of corresponding altitudes in similar triangles equals ratio of corresponding sides.`, `AM / PN = AB / PQ = &radic;<span class="sqrt">4 / 9</span> = 2 : 3.`], final: `(d) 2 : 3` },
+      { id: '2021-1M-7', year: 2021, ch: 'ch8', marks: 1, q: `If 2 sin<sup>2</sup>&beta; &minus; cos<sup>2</sup>&beta; = 2, then &beta; is:`, opts: [`0&deg;`, `90&deg;`, `45&deg;`, `30&deg;`], ans: 1, steps: [`Substitute cos<sup>2</sup>&beta; = 1 &minus; sin<sup>2</sup>&beta;: 2 sin<sup>2</sup>&beta; &minus; (1 &minus; sin<sup>2</sup>&beta;) = 2.`, `3 sin<sup>2</sup>&beta; &minus; 1 = 2 &rArr; 3 sin<sup>2</sup>&beta; = 3 &rArr; sin&beta; = 1 &rArr; &beta; = 90&deg;.`], final: `(b) 90°` },
+      { id: '2021-1M-8', year: 2021, ch: 'ch1', marks: 1, q: `Prime factors of the denominator of a rational number with terminating decimal expansion 44.123 are:`, opts: [`2, 3`, `2, 3, 5`, `2, 5`, `3, 5`], ans: 2, steps: [`A rational number has a terminating decimal expansion if and only if the prime factors of its denominator in simplest form are of the form 2<sup>n</sup>5<sup>m</sup>.`], final: `(c) 2, 5` },
+      { id: '2021-1M-9', year: 2021, ch: 'ch3', marks: 1, q: `The lines <var>x</var> = <var>a</var> and <var>y</var> = <var>b</var> are:`, opts: [`intersecting`, `parallel`, `overlapping`, `none of these`], ans: 0, steps: [`Line x = a is parallel to the y-axis; line y = b is parallel to the x-axis.`, `They intersect perpendicularly at the point (a, b).`], final: `(a) intersecting` },
+      { id: '2021-1M-10', year: 2021, ch: 'ch7', marks: 1, q: `The distance of point A(&minus;5, 6) from the origin (0, 0) is:`, opts: [`11 units`, `&radic;<span class="sqrt">61</span> units (opt b)`, `&radic;<span class="sqrt">11</span> units`, `&radic;<span class="sqrt">61</span> units`], ans: 3, steps: [`<var>D</var> = &radic;<span class="sqrt">(0 &minus; (&minus;5))<sup>2</sup> + (0 &minus; 6)<sup>2</sup></span> = &radic;<span class="sqrt">25 + 36</span> = &radic;<span class="sqrt">61</span> units.`], final: `(d) √61 units` },
+      { id: '2021-1M-11', year: 2021, ch: 'ch1', marks: 1, q: `If LCM(<var>x</var>, 18) = 36 and HCF(<var>x</var>, 18) = 2, then <var>x</var> is:`, opts: [`2`, `3`, `4`, `5`], ans: 2, steps: [`LCM &times; HCF = <var>x</var> &times; 18 &rArr; 36 &times; 2 = 18<var>x</var>.`, `72 = 18<var>x</var> &rArr; <var>x</var> = 4.`], final: `(c) 4` },
+      { id: '2021-1M-12', year: 2021, ch: 'ch8', marks: 1, q: `If 4 tan&beta; = 3, then <span class="frac"><span>4 sin&beta; &minus; 3 cos&beta;</span><span>4 sin&beta; + 3 cos&beta;</span></span> =`, opts: [`0`, `1/3`, `2/3`, `3/4`], ans: 0, steps: [`Divide numerator and denominator by cos&beta;: (4 tan&beta; &minus; 3) / (4 tan&beta; + 3).`, `Substitute 4 tan&beta; = 3: (3 &minus; 3) / (3 + 3) = 0.`], final: `(a) 0` },
+      { id: '2021-2M-1', year: 2021, ch: 'ch1', marks: 2, q: `If HCF(306, 657) = 9, find LCM(306, 657).`, steps: [`Use the identity HCF(a, b) &times; LCM(a, b) = a &times; b.`, `9 &times; LCM = 306 &times; 657 &rArr; LCM = (306 &times; 657) / 9 = 34 &times; 657 = 22338.`], final: `LCM = 22,338` },
+      { id: '2021-2M-2', year: 2021, ch: 'ch10', marks: 2, q: `If tangents PA and PB from point P to a circle with centre O are inclined to each other at an angle of 80&deg;, then find &ang;POA.`, steps: [`OP bisects &ang;APB &rArr; &ang;APO = 80&deg; / 2 = 40&deg;.`, `In right &Delta;OAP (&ang;OAP = 90&deg;): &ang;POA = 90&deg; &minus; 40&deg; = 50&deg;.`], final: `∠POA = 50°` },
+      { id: '2021-2M-3', year: 2021, ch: 'ch1', marks: 2, q: `If the sum of two numbers is 1215 and their HCF is 81, find the possible number of pairs of such numbers.`, steps: [`Let the two numbers be 81<var>x</var> and 81<var>y</var>, where <var>x</var>, <var>y</var> are co-prime positive integers.`, `81<var>x</var> + 81<var>y</var> = 1215 &rArr; <var>x</var> + <var>y</var> = 15.`, `Co-prime pairs adding up to 15: (1, 14), (2, 13), (4, 11), (7, 8).`], final: `4 possible pairs` },
+      { id: '2021-2M-4', year: 2021, ch: 'ch8', marks: 2, q: `If tan&alpha; + cot&alpha; = 2, then find the value of tan<sup>20</sup>&alpha; + cot<sup>20</sup>&alpha;.`, steps: [`tan&alpha; + 1/tan&alpha; = 2 &rArr; tan<sup>2</sup>&alpha; &minus; 2tan&alpha; + 1 = 0 &rArr; (tan&alpha; &minus; 1)<sup>2</sup> = 0 &rArr; tan&alpha; = 1.`, `Thus cot&alpha; = 1, so tan<sup>20</sup>&alpha; + cot<sup>20</sup>&alpha; = 1<sup>20</sup> + 1<sup>20</sup> = 2.`], final: `2` },
+      { id: '2021-2M-5', year: 2021, ch: 'ch3', marks: 2, q: `If 217<var>x</var> + 131<var>y</var> = 913 and 131<var>x</var> + 217<var>y</var> = 827, find <var>x</var> + <var>y</var>.`, steps: [`Add the two equations: (217 + 131)<var>x</var> + (131 + 217)<var>y</var> = 913 + 827.`, `348(<var>x</var> + <var>y</var>) = 1740 &rArr; <var>x</var> + <var>y</var> = 1740 / 348 = 5.`], final: `x + y = 5` },
+      { id: '2021-3M-1', year: 2021, ch: 'ch1', marks: 3, q: `Prove that &radic;<span class="sqrt">5</span> is an irrational number.`, steps: [`Assume &radic;<span class="sqrt">5</span> = <var>a</var>/<var>b</var> where <var>a</var>, <var>b</var> are co-prime integers (<var>b</var> &ne; 0).`, `Squaring: <var>a</var><sup>2</sup> = 5<var>b</var><sup>2</sup> &rArr; 5 divides <var>a</var><sup>2</sup>, so 5 divides <var>a</var>.`, `Let <var>a</var> = 5<var>c</var>: 25<var>c</var><sup>2</sup> = 5<var>b</var><sup>2</sup> &rArr; <var>b</var><sup>2</sup> = 5<var>c</var><sup>2</sup>, so 5 divides <var>b</var>.`, `Thus 5 is a common factor of <var>a</var> and <var>b</var>, contradicting co-primality. Hence &radic;<span class="sqrt">5</span> is irrational.`], final: `Hence Proved` },
+      { id: '2021-3M-2', year: 2021, ch: 'ch7', marks: 3, q: `The vertices of a parallelogram taken in order are A(1, 2), B(4, <var>y</var>), C(<var>x</var>, 6), and D(3, 5). Find the values of <var>x</var> and <var>y</var>.`, steps: [`Diagonals of a parallelogram bisect each other: Midpoint of AC = Midpoint of BD.`, `Midpoint of AC = ((x + 1)/2, (6 + 2)/2) = ((x + 1)/2, 4).`, `Midpoint of BD = ((3 + 4)/2, (5 + y)/2) = (7/2, (5 + y)/2).`, `Equating coordinates: (x + 1)/2 = 7/2 &rArr; x = 6; and 4 = (5 + y)/2 &rArr; y = 3.`], final: `x = 6, y = 3` },
+      { id: '2021-4M-1', year: 2021, ch: 'ch2', marks: 4, q: `<strong>Case Study (Diver Trajectory):</strong> The path of a diver jumping from a board 48 ft above water is modelled by <var>h</var>(<var>t</var>) = &minus;16<var>t</var><sup>2</sup> + 8<var>t</var> + <var>k</var>.<br>(i) Find the value of <var>k</var>. (1M)<br>(ii) At what time will she touch the water? (1M)<br>(iii) Write the polynomial modelling Rita's jump given zeroes &minus;1 and 2 with initial height 48 ft. (2M)`, steps: [`(i) At <var>t</var> = 0, <var>h</var>(0) = 48 &rArr; &minus;16(0) + 8(0) + <var>k</var> = 48 &rArr; <var>k</var> = 48.`, `(ii) When touching water, <var>h</var>(<var>t</var>) = 0 &rArr; &minus;16<var>t</var><sup>2</sup> + 8<var>t</var> + 48 = 0 &rArr; 2<var>t</var><sup>2</sup> &minus; <var>t</var> &minus; 6 = 0 &rArr; (2<var>t</var> + 3)(<var>t</var> &minus; 2) = 0. Since <var>t</var> &gt; 0, <var>t</var> = 2 s.`, `(iii) <var>p</var>(<var>t</var>) = <var>c</var>(<var>t</var> + 1)(<var>t</var> &minus; 2). Using <var>p</var>(0) = 48 &rArr; &minus;2<var>c</var> = 48 &rArr; <var>c</var> = &minus;24. Thus <var>p</var>(<var>t</var>) = &minus;24<var>t</var><sup>2</sup> + 24<var>t</var> + 48.`], final: `(i) k = 48; (ii) t = 2 s; (iii) −24t² + 24t + 48` },
+      { id: '2021-5M-2', year: 2021, ch: 'ch5', marks: 5, q: `A manufacturer of TV sets produced 600 sets in the 3rd year and 700 sets in the 7th year. Assuming uniform annual production increase, find: (i) production in the 1st year, (ii) production in the 10th year, and (iii) total production in the first 7 years.`, steps: [`Given a<sub>3</sub> = <var>a</var> + 2<var>d</var> = 600 and a<sub>7</sub> = <var>a</var> + 6<var>d</var> = 700.`, `Subtracting equations: 4<var>d</var> = 100 &rArr; <var>d</var> = 25.`, `(i) 1st year production <var>a</var> = 600 &minus; 2(25) = 550 sets.`, `(ii) 10th year production a<sub>10</sub> = 550 + 9(25) = 775 sets.`, `(iii) Total in 7 years S<sub>7</sub> = (7/2)[2(550) + 6(25)] = (7/2)(1250) = 4375 sets.`], final: `(i) 550; (ii) 775; (iii) 4375 sets` },
+
+      // --- 2022 ---
+      { id: '2022-1M-1', year: 2022, ch: 'ch1', marks: 1, q: `If two positive integers <var>a</var> and <var>b</var> are written as <var>a</var> = <var>x</var><sup>3</sup><var>y</var><sup>2</sup> and <var>b</var> = <var>x</var><var>y</var><sup>3</sup>, where <var>x</var>, <var>y</var> are prime numbers, then HCF(<var>a</var>, <var>b</var>) is:`, opts: [`xy`, `xy²`, `x³y³`, `x²y²`], ans: 1, steps: [`Take the lowest power of each common prime factor: x<sup>1</sup> and y<sup>2</sup>.`, `HCF(a, b) = xy<sup>2</sup>.`], final: `(b) xy²` },
+      { id: '2022-1M-2', year: 2022, ch: 'ch2', marks: 1, q: `If one zero of the quadratic polynomial <var>x</var><sup>2</sup> + 3<var>x</var> + <var>k</var> is 2, then the value of <var>k</var> is:`, opts: [`10`, `−10`, `−7`, `−2`], ans: 1, steps: [`Since 2 is a zero, p(2) = 0.`, `2<sup>2</sup> + 3(2) + <var>k</var> = 0 &rArr; 10 + <var>k</var> = 0 &rArr; <var>k</var> = &minus;10.`], final: `(b) −10` },
+      { id: '2022-1M-3', year: 2022, ch: 'ch3', marks: 1, q: `The pair of equations <var>x</var> + 2<var>y</var> + 5 = 0 and &minus;3<var>x</var> &minus; 6<var>y</var> + 1 = 0 has:`, opts: [`a unique solution`, `exactly two solutions`, `infinitely many solutions`, `no solution`], ans: 3, steps: [`Compare ratios: a<sub>1</sub>/a<sub>2</sub> = 1/(&minus;3) = &minus;1/3; b<sub>1</sub>/b<sub>2</sub> = 2/(&minus;6) = &minus;1/3; c<sub>1</sub>/c<sub>2</sub> = 5/1 = 5.`, `Since a<sub>1</sub>/a<sub>2</sub> = b<sub>1</sub>/b<sub>2</sub> &ne; c<sub>1</sub>/c<sub>2</sub>, lines are parallel and have no solution.`], final: `(d) no solution` },
+      { id: '2022-1M-4', year: 2022, ch: 'ch7', marks: 1, q: `The distance of point P(&minus;6, 8) from the origin (0, 0) is:`, opts: [`8 units`, `2√7 units`, `10 units`, `6 units`], ans: 2, steps: [`<var>d</var> = &radic;<span class="sqrt">(&minus;6)<sup>2</sup> + 8<sup>2</sup></span> = &radic;<span class="sqrt">36 + 64</span> = &radic;<span class="sqrt">100</span> = 10 units.`], final: `(c) 10 units` },
+      { id: '2022-1M-5', year: 2022, ch: 'ch14', marks: 1, q: `Which of the following cannot be the probability of an event?`, opts: [`2/3`, `−1.5`, `15%`, `0.7`], ans: 1, steps: [`Probability of any event satisfies 0 &le; P(E) &le; 1.`, `Probability cannot be negative, hence &minus;1.5 is impossible.`], final: `(b) −1.5` },
+      { id: '2022-2M-1', year: 2022, ch: 'ch4', marks: 2, q: `Solve the quadratic equation <var>x</var><sup>2</sup> + 2&radic;<span class="sqrt">2</span><var>x</var> &minus; 6 = 0 for <var>x</var>.`, steps: [`Split the middle term: <var>x</var><sup>2</sup> + 3&radic;<span class="sqrt">2</span><var>x</var> &minus; &radic;<span class="sqrt">2</span><var>x</var> &minus; 6 = 0.`, `Factorise: <var>x</var>(<var>x</var> + 3&radic;<span class="sqrt">2</span>) &minus; &radic;<span class="sqrt">2</span>(<var>x</var> + 3&radic;<span class="sqrt">2</span>) = 0 &rArr; (<var>x</var> + 3&radic;<span class="sqrt">2</span>)(<var>x</var> &minus; &radic;<span class="sqrt">2</span>) = 0.`], final: `x = √2 or x = −3√2` },
+      { id: '2022-2M-2', year: 2022, ch: 'ch5', marks: 2, q: `Which term of the AP &minus;11/2, &minus;3, &minus;1/2, &hellip; is 49/2?`, steps: [`First term <var>a</var> = &minus;11/2; common difference <var>d</var> = &minus;3 &minus; (&minus;11/2) = 5/2.`, `49/2 = &minus;11/2 + (<var>n</var> &minus; 1)(5/2) &rArr; 49 = &minus;11 + 5(<var>n</var> &minus; 1).`, `60 = 5(<var>n</var> &minus; 1) &rArr; <var>n</var> &minus; 1 = 12 &rArr; <var>n</var> = 13.`], final: `13th term` },
+      { id: '2022-2M-3', year: 2022, ch: 'ch12', marks: 2, q: `A solid piece of metal in the form of a cuboid of dimensions 11 cm &times; 7 cm &times; 7 cm is melted to form <var>n</var> solid spheres of radii 7/2 cm each. Find <var>n</var>.`, steps: [`Volume of cuboid = 11 &times; 7 &times; 7 = 539 cm<sup>3</sup>.`, `Volume of one sphere = (4/3)&pi;(7/2)<sup>3</sup> = (4/3) &times; (22/7) &times; (343/8) = 539/3 cm<sup>3</sup>.`, `539 = <var>n</var> &times; (539/3) &rArr; <var>n</var> = 3.`], final: `n = 3 solid spheres` },
+      { id: '2022-2M-4', year: 2022, ch: 'ch10', marks: 2, q: `In a circle centred at O, XAY is a tangent to the circle at point A. If &ang;ABO = 40&deg;, find &ang;BAY and &ang;AOB.`, steps: [`Radius OA &perp; tangent XAY &rArr; &ang;XAO = 90&deg; (and &ang;OAY = 90&deg;).`, `In &Delta;AOB, OA = OB (radii) &rArr; &ang;OAB = &ang;OBA = 40&deg;.`, `&ang;AOB = 180&deg; &minus; (40&deg; + 40&deg;) = 100&deg;.`, `By linear pair: &ang;BAY + &ang;OAB + &ang;XAO = 180&deg; &rArr; &ang;BAY = 180&deg; &minus; 130&deg; = 50&deg;.`], final: `∠BAY = 50°, ∠AOB = 100°` },
+      { id: '2022-2M-5', year: 2022, ch: 'ch13', marks: 2, q: `If the mode of the following frequency distribution is 55, find the value of <var>x</var>:<table><tr><th>Class</th><td>0–15</td><td>15–30</td><td>30–45</td><td>45–60</td><td>60–75</td><td>75–90</td></tr><tr><th>Freq</th><td>10</td><td>7</td><td><var>x</var></td><td>15</td><td>10</td><td>12</td></tr></table>`, steps: [`Mode = 55 lies in modal class 45–60, so <var>l</var> = 45, <var>h</var> = 15, f<sub>1</sub> = 15, f<sub>0</sub> = <var>x</var>, f<sub>2</sub> = 10.`, `55 = 45 + [(15 &minus; <var>x</var>) / (30 &minus; <var>x</var> &minus; 10)] &times; 15 &rArr; 10 = 15(15 &minus; <var>x</var>) / (20 &minus; <var>x</var>).`, `200 &minus; 10<var>x</var> = 225 &minus; 15<var>x</var> &rArr; 5<var>x</var> = 25 &rArr; <var>x</var> = 5.`], final: `x = 5` },
+      { id: '2022-3M-1', year: 2022, ch: 'ch9', marks: 3, q: `AB is a tower of height 50 m. A man standing on its top observes two cars on opposite sides of the tower with angles of depression 30&deg; and 45&deg; respectively. Find the distance between the two cars [Use &radic;<span class="sqrt">3</span> = 1.732].`, steps: [`In right &Delta;ABC (30&deg;): tan 30&deg; = 50 / BC &rArr; BC = 50&radic;<span class="sqrt">3</span> m.`, `In right &Delta;ABD (45&deg;): tan 45&deg; = 50 / BD &rArr; BD = 50 m.`, `Distance CD = BC + BD = 50(&radic;<span class="sqrt">3</span> + 1) = 50 &times; 2.732 = 136.6 m.`], final: `136.6 m` },
+      { id: '2022-3M-2', year: 2022, ch: 'ch5', marks: 3, q: `If the last term of an AP of 30 terms is 119 and the 8th term from the end is 91, find the common difference and the sum of all terms of the AP.`, steps: [`8th term from the end: <var>l</var> &minus; 7<var>d</var> = 119 &minus; 7<var>d</var> = 91 &rArr; 7<var>d</var> = 28 &rArr; <var>d</var> = 4.`, `a<sub>30</sub> = <var>a</var> + 29(4) = 119 &rArr; <var>a</var> = 3.`, `Sum S<sub>30</sub> = (30/2)(3 + 119) = 15 &times; 122 = 1830.`], final: `d = 4, S₃₀ = 1830` },
+      { id: '2022-3M-3', year: 2022, ch: 'ch4', marks: 3, q: `Find the value of <var>p</var> for which the quadratic equation <var>p</var>(<var>x</var> &minus; 4)(<var>x</var> &minus; 2) + (<var>x</var> &minus; 1)<sup>2</sup> = 0 has real and equal roots.`, steps: [`Expand: (<var>p</var> + 1)<var>x</var><sup>2</sup> &minus; 2(3<var>p</var> + 1)<var>x</var> + (8<var>p</var> + 1) = 0.`, `Set Discriminant <var>D</var> = 4(3<var>p</var> + 1)<sup>2</sup> &minus; 4(<var>p</var> + 1)(8<var>p</var> + 1) = 0.`, `9<var>p</var><sup>2</sup> + 6<var>p</var> + 1 &minus; (8<var>p</var><sup>2</sup> + 9<var>p</var> + 1) = 0 &rArr; <var>p</var><sup>2</sup> &minus; 3<var>p</var> = 0 &rArr; <var>p</var> = 0 or <var>p</var> = 3.`], final: `p = 0 or p = 3` },
+      { id: '2022-4M-1', year: 2022, ch: 'ch12', marks: 4, q: `<strong>Case Study (Circus Tent):</strong> A circus tent is in the shape of a cylinder surmounted by a conical top. Height and diameter of cylindrical part are 9 m and 30 m respectively, and height of conical top is 8 m.<br>(i) Find the area of the canvas used in making the tent. (3M)<br>(ii) Find the cost of canvas bought at Rs 200 per m<sup>2</sup> if 30 m<sup>2</sup> was wasted in stitching. (1M)`, steps: [`Radius <var>r</var> = 15 m, cylinder height h<sub>1</sub> = 9 m, cone height h<sub>2</sub> = 8 m.`, `Slant height <var>l</var> = &radic;<span class="sqrt">15<sup>2</sup> + 8<sup>2</sup></span> = &radic;<span class="sqrt">289</span> = 17 m.`, `(i) Canvas area = &pi;<var>r</var>(2h<sub>1</sub> + <var>l</var>) = (22/7) &times; 15 &times; (18 + 17) = 22 &times; 15 &times; 5 = 1650 m<sup>2</sup>.`, `(ii) Total bought = 1650 + 30 = 1680 m<sup>2</sup>; Cost = 1680 &times; 200 = Rs 3,36,000.`], final: `(i) 1650 m²; (ii) Rs 3,36,000` },
+      { id: '2022-4M-2', year: 2022, ch: 'ch13', marks: 4, q: `<strong>Case Study (Yoga Camp):</strong> Ages of 140 participants:<br><table><tr><th>Age</th><td>15–25</td><td>25–35</td><td>35–45</td><td>45–55</td><td>55–65</td><td>65–75</td><td>75–85</td></tr><tr><th>People</th><td>8</td><td>10</td><td>15</td><td>25</td><td>40</td><td>24</td><td>18</td></tr></table>(i) Find the median age. (2M)<br>(ii) If <var>x</var> more people of age group 65–75 had enrolled, mean age would be 58. Find <var>x</var>. (2M)`, steps: [`(i) Cumulative frequencies: 8, 18, 33, 58, 98, 122, 140. N/2 = 70 &rArr; Median class 55–65.`, `Median = 55 + [(70 &minus; 58)/40] &times; 10 = 55 + 3 = 58 years.`, `(ii) &Sigma;f<sub>i</sub>x<sub>i</sub> = 7830 + 70<var>x</var> and &Sigma;f<sub>i</sub> = 140 + <var>x</var>.`, `(7830 + 70<var>x</var>)/(140 + <var>x</var>) = 58 &rArr; 12<var>x</var> = 290 &rArr; <var>x</var> &approx; 24.`], final: `(i) 58 years; (ii) x ≈ 24` },
+      { id: '2022-5M-1', year: 2022, ch: 'ch4', marks: 5, q: `The product of the digits of a 2-digit number is 24. If 18 is subtracted from the number, the digits interchange their places. Find the number.`, steps: [`Let tens digit be <var>x</var> and units digit be <var>y</var>. Number = 10<var>x</var> + <var>y</var>, and <var>x</var><var>y</var> = 24.`, `(10<var>x</var> + <var>y</var>) &minus; 18 = 10<var>y</var> + <var>x</var> &rArr; <var>x</var> &minus; <var>y</var> = 2.`, `Substitute <var>y</var> = 24/<var>x</var>: <var>x</var><sup>2</sup> &minus; 2<var>x</var> &minus; 24 = 0 &rArr; (<var>x</var> &minus; 6)(<var>x</var> + 4) = 0.`, `Since digits are positive, <var>x</var> = 6 and <var>y</var> = 4.`], final: `64` },
+      { id: '2022-5M-2', year: 2022, ch: 'ch10', marks: 5, q: `Prove that a parallelogram circumscribing a circle is a rhombus.`, steps: [`Let parallelogram ABCD touch the circle at P, Q, R, S on sides AB, BC, CD, DA.`, `Tangents from external points are equal: AP = AS, BP = BQ, CR = CQ, DR = DS.`, `Add all four: (AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ) &rArr; AB + CD = AD + BC.`, `Since ABCD is a parallelogram (AB = CD, AD = BC), 2AB = 2BC &rArr; AB = BC.`, `All four sides are equal, so ABCD is a rhombus.`], final: `Hence Proved` },
+
+      // --- 2023 ---
+      { id: '2023-1M-1', year: 2023, ch: 'ch1', marks: 1, q: `The ratio of HCF to LCM of the least composite number and the least prime number is:`, opts: [`1 : 2`, `2 : 1`, `1 : 1`, `1 : 3`], ans: 0, steps: [`Least composite = 4, least prime = 2. HCF = 2, LCM = 4.`, `HCF : LCM = 2 : 4 = 1 : 2.`], final: `(a) 1 : 2` },
+      { id: '2023-1M-2', year: 2023, ch: 'ch2', marks: 1, q: `If &alpha;, &beta; are the zeroes of the polynomial <var>p</var>(<var>x</var>) = <var>x</var><sup>2</sup> &minus; 1, then the value of (&alpha; + &beta;) is:`, opts: [`2`, `1`, `−1`, `0`], ans: 3, steps: [`Here <var>a</var> = 1, <var>b</var> = 0, <var>c</var> = &minus;1.`, `Sum of zeroes &alpha; + &beta; = &minus;<var>b</var>/<var>a</var> = 0.`], final: `(d) 0` },
+      { id: '2023-1M-3', year: 2023, ch: 'ch4', marks: 1, q: `The roots of the quadratic equation <var>x</var><sup>2</sup> + 3<var>x</var> &minus; 10 = 0 are:`, opts: [`2, −5`, `−2, 5`, `2, 5`, `−2, −5`], ans: 0, steps: [`Factorise: <var>x</var><sup>2</sup> + 5<var>x</var> &minus; 2<var>x</var> &minus; 10 = 0 &rArr; (<var>x</var> &minus; 2)(<var>x</var> + 5) = 0.`, `<var>x</var> = 2 or <var>x</var> = &minus;5.`], final: `(a) 2, −5` },
+      { id: '2023-1M-4', year: 2023, ch: 'ch5', marks: 1, q: `The next term of the AP &radic;<span class="sqrt">6</span>, &radic;<span class="sqrt">24</span>, &radic;<span class="sqrt">54</span>, &hellip; is:`, opts: [`√60`, `√96`, `√72`, `√216`], ans: 1, steps: [`Simplify terms: &radic;<span class="sqrt">6</span>, 2&radic;<span class="sqrt">6</span>, 3&radic;<span class="sqrt">6</span>, so <var>d</var> = &radic;<span class="sqrt">6</span>.`, `Next term = 4&radic;<span class="sqrt">6</span> = &radic;<span class="sqrt">16 &times; 6</span> = &radic;<span class="sqrt">96</span>.`], final: `(b) √96` },
+      { id: '2023-1M-5', year: 2023, ch: 'ch7', marks: 1, q: `The distance of the point (&minus;6, 8) from the x-axis is:`, opts: [`6 units`, `−6 units`, `8 units`, `10 units`], ans: 2, steps: [`Perpendicular distance of (<var>x</var>, <var>y</var>) from the x-axis is |<var>y</var>| = |8| = 8 units.`], final: `(c) 8 units` },
+      { id: '2023-1M-6', year: 2023, ch: 'ch8', marks: 1, q: `If tan 3&theta; = &radic;<span class="sqrt">3</span>, then &theta; is equal to:`, opts: [`60°`, `30°`, `20°`, `10°`], ans: 2, steps: [`tan 60&deg; = &radic;<span class="sqrt">3</span> &rArr; 3&theta; = 60&deg; &rArr; &theta; = 20&deg;.`], final: `(c) 20°` },
+      { id: '2023-1M-7', year: 2023, ch: 'ch10', marks: 1, q: `In a circle with centre O, PQ is a tangent to the circle at B (or A). If &ang;AOB = 95&deg;, then the measure of &ang;ABQ is:`, opts: [`47.5°`, `42.5°`, `85°`, `95°`], ans: 0, steps: [`In isosceles &Delta;OAB (OA = OB): &ang;OAB = &ang;OBA = (180&deg; &minus; 95&deg;)/2 = 42.5&deg;.`, `Since radius &perp; tangent (&ang;OBQ = 90&deg;), &ang;ABQ = 90&deg; &minus; 42.5&deg; = 47.5&deg;.`], final: `(a) 47.5°` },
+      { id: '2023-1M-8', year: 2023, ch: 'ch13', marks: 1, q: `The empirical relation between mode, median, and mean of a distribution is:`, opts: [`Mode = 3Median − 2Mean`, `Mode = 3Mean − 2Median`, `Mode = 2Median − 3Mean`, `Mode = 2Mean − 3Median`], ans: 0, steps: [`Standard empirical relationship: Mode = 3(Median) &minus; 2(Mean).`], final: `(a) Mode = 3Median − 2Mean` },
+      { id: '2023-1M-9', year: 2023, ch: 'ch14', marks: 1, q: `The probability that a leap year has 53 Sundays is:`, opts: [`2/7`, `1/7`, `5/7`, `3/7`], ans: 0, steps: [`A leap year has 366 days = 52 weeks + 2 extra days.`, `Out of 7 pairs of consecutive days, 2 include Sunday: (Sun, Mon) and (Sat, Sun). <var>P</var> = 2/7.`], final: `(a) 2/7` },
+      { id: '2023-1M-10', year: 2023, ch: 'ch1', marks: 1, q: `The LCM of the smallest 2-digit number and smallest composite number is:`, opts: [`12`, `4`, `20`, `40`], ans: 2, steps: [`Smallest 2-digit number = 10 = 2 &times; 5; smallest composite = 4 = 2<sup>2</sup>.`, `LCM(10, 4) = 2<sup>2</sup> &times; 5 = 20.`], final: `(c) 20` },
+      { id: '2023-2M-1', year: 2023, ch: 'ch1', marks: 2, q: `Show that 6<sup><var>n</var></sup> cannot end with the digit 0 for any natural number <var>n</var>.`, steps: [`To end in 0, a number's prime factorisation must contain both 2 and 5.`, `6<sup><var>n</var></sup> = (2 &times; 3)<sup><var>n</var></sup> = 2<sup><var>n</var></sup> &times; 3<sup><var>n</var></sup>.`, `By the Fundamental Theorem of Arithmetic, 5 is absent from the unique prime factorisation, so 6<sup><var>n</var></sup> never ends in 0.`], final: `Hence Proved` },
+      { id: '2023-2M-2', year: 2023, ch: 'ch2', marks: 2, q: `If one zero of the polynomial <var>p</var>(<var>x</var>) = 6<var>x</var><sup>2</sup> + 37<var>x</var> &minus; (<var>k</var> &minus; 2) is reciprocal of the other, find <var>k</var>.`, steps: [`Let zeroes be &alpha; and 1/&alpha;, so their product is 1.`, `Product = <var>c</var>/<var>a</var> = &minus;(<var>k</var> &minus; 2)/6 = 1 &rArr; &minus;<var>k</var> + 2 = 6 &rArr; <var>k</var> = &minus;4.`], final: `k = −4` },
+      { id: '2023-2M-3', year: 2023, ch: 'ch3', marks: 2, q: `Two numbers are in the ratio 2 : 3 and their LCM is 180. What is the HCF of these numbers?`, steps: [`Let the numbers be 2<var>x</var> and 3<var>x</var>, so HCF = <var>x</var>.`, `LCM(2<var>x</var>, 3<var>x</var>) = 6<var>x</var> = 180 &rArr; <var>x</var> = 30.`], final: `HCF = 30` },
+      { id: '2023-2M-4', year: 2023, ch: 'ch8', marks: 2, q: `Evaluate: <span class="frac"><span>5 cos<sup>2</sup>60&deg; + 4 sec<sup>2</sup>30&deg; &minus; tan<sup>2</sup>45&deg;</span><span>sin<sup>2</sup>30&deg; + cos<sup>2</sup>30&deg;</span></span>.`, steps: [`Denominator = sin<sup>2</sup>30&deg; + cos<sup>2</sup>30&deg; = 1.`, `Numerator = 5(1/2)<sup>2</sup> + 4(2/&radic;<span class="sqrt">3</span>)<sup>2</sup> &minus; 1<sup>2</sup> = 5/4 + 16/3 &minus; 1.`, `Combine: (15 + 64 &minus; 12) / 12 = 67 / 12.`], final: `67 / 12` },
+      { id: '2023-3M-1', year: 2023, ch: 'ch7', marks: 3, q: `Find the ratio in which the y-axis divides the line segment joining the points (5, &minus;6) and (&minus;1, &minus;4).`, steps: [`Let the y-axis divide the segment in ratio <var>k</var> : 1 at P(0, <var>y</var>).`, `Using section formula for x-coordinate: 0 = (<var>k</var>(&minus;1) + 1(5)) / (<var>k</var> + 1) &rArr; &minus;<var>k</var> + 5 = 0 &rArr; <var>k</var> = 5.`], final: `5 : 1` },
+      { id: '2023-3M-2', year: 2023, ch: 'ch8', marks: 3, q: `Prove that <span class="frac"><span>sin<var>A</var> &minus; 2 sin<sup>3</sup><var>A</var></span><span>2 cos<sup>3</sup><var>A</var> &minus; cos<var>A</var></span></span> = tan<var>A</var>.`, steps: [`Factorise LHS: [sin<var>A</var>(1 &minus; 2 sin<sup>2</sup><var>A</var>)] / [cos<var>A</var>(2 cos<sup>2</sup><var>A</var> &minus; 1)].`, `Replace sin<sup>2</sup><var>A</var> = 1 &minus; cos<sup>2</sup><var>A</var> in numerator: 1 &minus; 2(1 &minus; cos<sup>2</sup><var>A</var>) = 2 cos<sup>2</sup><var>A</var> &minus; 1.`, `Cancel common factor (2 cos<sup>2</sup><var>A</var> &minus; 1): sin<var>A</var> / cos<var>A</var> = tan<var>A</var> = RHS.`], final: `Hence Proved` },
+      { id: '2023-3M-3', year: 2023, ch: 'ch10', marks: 3, q: `Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle.`, steps: [`Let chord AB touch the smaller circle at P, so OP &perp; AB with OA = 5 cm and OP = 3 cm.`, `In right &Delta;OPA: AP = &radic;<span class="sqrt">5<sup>2</sup> &minus; 3<sup>2</sup></span> = &radic;<span class="sqrt">16</span> = 4 cm.`, `Since OP bisects AB, AB = 2 &times; 4 = 8 cm.`], final: `8 cm` },
+      { id: '2023-4M-1', year: 2023, ch: 'ch3', marks: 4, q: `<strong>Case Study (Sports Awards):</strong> Two schools P and Q award prizes for Hockey (Rs <var>x</var>) and Cricket (Rs <var>y</var>). School P awarded Rs 9,500 to 5 and 4 students; School Q awarded Rs 7,370 to 4 and 3 students.<br>(i) Represent algebraically. (1M)<br>(ii) Find Hockey &amp; Cricket prizes. (2M)<br>(iii) Total prize for 2 students each? (1M)`, steps: [`(i) 5<var>x</var> + 4<var>y</var> = 9500 and 4<var>x</var> + 3<var>y</var> = 7370.`, `(ii) Multiply Eq 1 by 3 and Eq 2 by 4: 15<var>x</var> + 12<var>y</var> = 28500 and 16<var>x</var> + 12<var>y</var> = 29480. Subtracting gives <var>x</var> = 980, and <var>y</var> = 1150.`, `(iii) Total for 2 each = 2(980 + 1150) = Rs 4260.`], final: `Hockey = Rs 980, Cricket = Rs 1150, Total = Rs 4260` },
+      { id: '2023-4M-2', year: 2023, ch: 'ch7', marks: 4, q: `<strong>Case Study (Triangular Field):</strong> Inside right triangle AQC, square PQRS has P(&minus;200, 0), Q(200, 0), and A(200, 800).<br>(i) Find coordinates of R and S. (1M)<br>(ii) Calculate area of square PQRS. (2M)<br>(iii) Find the ratio in which S divides CA. (1M)`, steps: [`(i) Side length PQ = 200 &minus; (&minus;200) = 400 units. So R = (200, 400) and S = (&minus;200, 400).`, `(ii) Area = 400<sup>2</sup> = 160,000 sq units.`, `(iii) Since S is at mid-height (400 out of 800), S divides CA in ratio 1 : 1.`], final: `(i) R(200, 400), S(−200, 400); (ii) 160,000; (iii) 1 : 1` },
+      { id: '2023-5M-1', year: 2023, ch: 'ch5', marks: 5, q: `If the sum of first 6 terms of an AP is 36 and that of first 16 terms is 256, find the sum of first 10 terms.`, steps: [`S<sub>6</sub> = 3(2<var>a</var> + 5<var>d</var>) = 36 &rArr; 2<var>a</var> + 5<var>d</var> = 12.`, `S<sub>16</sub> = 8(2<var>a</var> + 15<var>d</var>) = 256 &rArr; 2<var>a</var> + 15<var>d</var> = 32.`, `Subtracting: 10<var>d</var> = 20 &rArr; <var>d</var> = 2, and <var>a</var> = 1.`, `S<sub>10</sub> = 5[2(1) + 9(2)] = 5 &times; 20 = 100.`], final: `S₁₀ = 100` },
+      { id: '2023-5M-2', year: 2023, ch: 'ch6', marks: 5, q: `State and prove the Basic Proportionality Theorem (Thales Theorem).`, steps: [`Statement: A line drawn parallel to one side of a triangle intersecting the other two sides divides them in the same ratio.`, `Construction: In &Delta;ABC with DE &parallel; BC, join BE, CD and draw EF &perp; AB, DG &perp; AC.`, `ar(&Delta;ADE)/ar(&Delta;BDE) = AD/DB and ar(&Delta;ADE)/ar(&Delta;DEC) = AE/EC.`, `Since &Delta;BDE and &Delta;DEC share base DE between DE &parallel; BC, their areas are equal. Hence AD/DB = AE/EC.`], final: `Hence Proved` },
+      { id: '2023-5M-3', year: 2023, ch: 'ch13', marks: 5, q: `The monthly milk expenditure of 200 families is shown below. Find <var>x</var> and the mean expenditure:<br><table><tr><th>Exp (Rs)</th><td>1000–1500</td><td>1500–2000</td><td>2000–2500</td><td>2500–3000</td><td>3000–3500</td><td>3500–4000</td><td>4000–4500</td><td>4500–5000</td></tr><tr><th>Families</th><td>24</td><td>40</td><td>33</td><td><var>x</var></td><td>30</td><td>22</td><td>16</td><td>7</td></tr></table>`, steps: [`Total families = 200 &rArr; 172 + <var>x</var> = 200 &rArr; <var>x</var> = 28.`, `Take assumed mean <var>A</var> = 2750, <var>h</var> = 500. &Sigma;f<sub>i</sub>u<sub>i</sub> = 24(&minus;3)+40(&minus;2)+33(&minus;1)+28(0)+30(1)+22(2)+16(3)+7(4) = &minus;35.`, `Mean = 2750 + (&minus;35/200) &times; 500 = 2750 &minus; 87.5 = Rs 2662.50.`], final: `x = 28, Mean = Rs 2662.50` },
+
+      // --- 2024 ---
+      { id: '2024-1M-1', year: 2024, ch: 'ch2', marks: 1, q: `If the sum of zeroes of <var>p</var>(<var>x</var>) = 2<var>x</var><sup>2</sup> &minus; <var>k</var>&radic;<span class="sqrt">2</span><var>x</var> + 1 is &radic;<span class="sqrt">2</span>, then <var>k</var> is:`, opts: [`√2`, `2`, `2√2`, `1/2`], ans: 1, steps: [`Sum of zeroes = &minus;<var>b</var>/<var>a</var> = (<var>k</var>&radic;<span class="sqrt">2</span>)/2.`, `Equate to &radic;<span class="sqrt">2</span>: <var>k</var>/2 = 1 &rArr; <var>k</var> = 2.`], final: `(b) 2` },
+      { id: '2024-1M-2', year: 2024, ch: 'ch14', marks: 1, q: `If the probability of a player winning a game is 0.79, the probability of losing the same game is:`, opts: [`1.79`, `0.31`, `0.21%`, `0.21`], ans: 3, steps: [`P(Losing) = 1 &minus; P(Winning) = 1 &minus; 0.79 = 0.21.`], final: `(d) 0.21` },
+      { id: '2024-1M-3', year: 2024, ch: 'ch4', marks: 1, q: `If the roots of <var>a</var><var>x</var><sup>2</sup> + <var>b</var><var>x</var> + <var>c</var> = 0 (<var>a</var> &ne; 0) are real and equal, then:`, opts: [`a = b²/c`, `b² = ac`, `ac = b²/4`, `c = b²/a`], ans: 2, steps: [`D = b<sup>2</sup> &minus; 4ac = 0 &rArr; 4ac = b<sup>2</sup> &rArr; ac = b<sup>2</sup>/4.`], final: `(c) ac = b²/4` },
+      { id: '2024-1M-4', year: 2024, ch: 'ch5', marks: 1, q: `In an AP, if <var>a</var> = 7, <var>a</var><sub><var>n</var></sub> = 84, and <var>S</var><sub><var>n</var></sub> = 2093/2, then <var>n</var> equals:`, opts: [`22`, `24`, `23`, `26`], ans: 2, steps: [`S<sub>n</sub> = (n/2)(a + a<sub>n</sub>) &rArr; 2093/2 = (n/2)(7 + 84) = 91n/2.`, `n = 2093 / 91 = 23.`], final: `(c) 23` },
+      { id: '2024-1M-5', year: 2024, ch: 'ch1', marks: 1, q: `If <var>p</var> = 18<var>a</var><sup>2</sup><var>b</var><sup>4</sup> and <var>q</var> = 20<var>a</var><sup>3</sup><var>b</var><sup>2</sup> (<var>a</var>, <var>b</var> prime), then LCM(<var>p</var>, <var>q</var>) is:`, opts: [`2a²b²`, `180a²b²`, `12a²b²`, `180a³b⁴`], ans: 3, steps: [`LCM(18, 20) = 180; highest powers of prime variables are a<sup>3</sup> and b<sup>4</sup>.`, `LCM(p, q) = 180a<sup>3</sup>b<sup>4</sup>.`], final: `(d) 180a³b⁴` },
+      { id: '2024-1M-6', year: 2024, ch: 'ch7', marks: 1, q: `AD is a median of &Delta;ABC with vertices A(5, &minus;6), B(6, 4), and C(0, 0). Length AD equals:`, opts: [`√68 units`, `2√15 units`, `√101 units`, `10 units`], ans: 0, steps: [`Midpoint D of BC = ((6+0)/2, (4+0)/2) = (3, 2).`, `AD = &radic;<span class="sqrt">(5 &minus; 3)<sup>2</sup> + (&minus;6 &minus; 2)<sup>2</sup></span> = &radic;<span class="sqrt">4 + 64</span> = &radic;<span class="sqrt">68</span> units.`], final: `(a) √68 units` },
+      { id: '2024-1M-7', year: 2024, ch: 'ch8', marks: 1, q: `If sec&theta; &minus; tan&theta; = <var>m</var>, then the value of sec&theta; + tan&theta; is:`, opts: [`1 − 1/m`, `m² − 1`, `1/m`, `−m`], ans: 2, steps: [`Using sec<sup>2</sup>&theta; &minus; tan<sup>2</sup>&theta; = 1: (sec&theta; &minus; tan&theta;)(sec&theta; + tan&theta;) = 1.`, `<var>m</var>(sec&theta; + tan&theta;) = 1 &rArr; sec&theta; + tan&theta; = 1/<var>m</var>.`], final: `(c) 1/m` },
+      { id: '2024-1M-8', year: 2024, ch: 'ch14', marks: 1, q: `From 1, 4, 7, 9, 16, 21, 25, if all even numbers are removed, the probability of getting a prime number from the remaining is:`, opts: [`2/5`, `1/5`, `1/7`, `2/7`], ans: 1, steps: [`Remove even numbers (4, 16). Remaining: {1, 7, 9, 21, 25} (total 5).`, `Only 7 is prime (1 is neither prime nor composite). Probability = 1/5.`], final: `(b) 1/5` },
+      { id: '2024-1M-9', year: 2024, ch: 'ch13', marks: 1, q: `For data <var>x</var><sub>1</sub>, &hellip;, <var>x</var><sub><var>n</var></sub> with frequencies <var>f</var><sub>1</sub>, &hellip;, <var>f</var><sub><var>n</var></sub>, the value of &Sigma;<var>f</var><sub><var>i</var></sub>(<var>x</var><sub><var>i</var></sub> &minus; <var>x&#772;</var>) equals:`, opts: [`nx̄`, `1`, `Σfᵢ`, `0`], ans: 3, steps: [`&Sigma;f<sub>i</sub>(x<sub>i</sub> &minus; x&#772;) = &Sigma;f<sub>i</sub>x<sub>i</sub> &minus; x&#772;&Sigma;f<sub>i</sub> = Nx&#772; &minus; Nx&#772; = 0.`], final: `(d) 0` },
+      { id: '2024-1M-10', year: 2024, ch: 'ch2', marks: 1, q: `The zeroes of <var>x</var><sup>2</sup> + <var>p</var><var>x</var> + <var>q</var> are twice the zeroes of 4<var>x</var><sup>2</sup> &minus; 5<var>x</var> &minus; 6. The value of <var>p</var> is:`, opts: [`−5/2`, `5/2`, `−5`, `10`], ans: 0, steps: [`For 4<var>x</var><sup>2</sup> &minus; 5<var>x</var> &minus; 6: &alpha; + &beta; = 5/4.`, `New sum = 2(&alpha; + &beta;) = 5/2 = &minus;<var>p</var> &rArr; <var>p</var> = &minus;5/2.`], final: `(a) −5/2` },
+      { id: '2024-1M-11', year: 2024, ch: 'ch7', marks: 1, q: `If the distance between points (3, &minus;5) and (<var>x</var>, &minus;5) is 15 units, then the values of <var>x</var> are:`, opts: [`12, −18`, `−12, 18`, `18, 5`, `−9, −12`], ans: 1, steps: [`&radic;<span class="sqrt">(<var>x</var> &minus; 3)<sup>2</sup> + 0</span> = 15 &rArr; |<var>x</var> &minus; 3| = 15.`, `<var>x</var> = 18 or <var>x</var> = &minus;12.`], final: `(b) −12, 18` },
+      { id: '2024-1M-12', year: 2024, ch: 'ch8', marks: 1, q: `If cos(&alpha; + &beta;) = 0, then the value of cos((&alpha; + &beta;)/2) is equal to:`, opts: [`1/√2`, `1/2`, `0`, `√2`], ans: 0, steps: [`cos(&alpha; + &beta;) = 0 &rArr; &alpha; + &beta; = 90&deg;.`, `(&alpha; + &beta;)/2 = 45&deg; &rArr; cos 45&deg; = 1/&radic;<span class="sqrt">2</span>.`], final: `(a) 1/√2` },
+      { id: '2024-1M-13', year: 2024, ch: 'ch12', marks: 1, q: `A solid sphere is cut into two hemispheres. The ratio of the surface area of the sphere to that of two hemispheres taken together is:`, opts: [`1 : 1`, `1 : 4`, `2 : 3`, `3 : 2`], ans: 2, steps: [`Sphere SA = 4&pi;r<sup>2</sup>; TSA of two hemispheres = 2 &times; 3&pi;r<sup>2</sup> = 6&pi;r<sup>2</sup>.`, `Ratio = 4 : 6 = 2 : 3.`], final: `(c) 2 : 3` },
+      { id: '2024-1M-14', year: 2024, ch: 'ch3', marks: 1, q: `The value of <var>k</var> for which 3<var>x</var> &minus; <var>y</var> + 8 = 0 and 6<var>x</var> &minus; <var>k</var><var>y</var> + 16 = 0 has infinitely many solutions is:`, opts: [`−2`, `2`, `1/2`, `−1/2`], ans: 1, steps: [`3/6 = (&minus;1)/(&minus;<var>k</var>) = 8/16 &rArr; 1/2 = 1/<var>k</var> &rArr; <var>k</var> = 2.`], final: `(b) 2` },
+      { id: '2024-1M-15', year: 2024, ch: 'ch7', marks: 1, q: `The centre of a circle is at (2, 0). If one end of a diameter is at (6, 0), the other end is at:`, opts: [`(0, 0)`, `(4, 0)`, `(−2, 0)`, `(−6, 0)`], ans: 2, steps: [`(6 + <var>x</var>)/2 = 2 &rArr; <var>x</var> = &minus;2; (0 + <var>y</var>)/2 = 0 &rArr; <var>y</var> = 0.`], final: `(c) (−2, 0)` },
+      { id: '2024-1M-16', year: 2024, ch: 'ch10', marks: 1, q: `Tangents PA and PB to a circle centred at O from P are perpendicular to each other. If PA = 5 cm, length of chord AB is:`, opts: [`5 cm`, `5√2 cm`, `2√5 cm`, `10 cm`], ans: 1, steps: [`&Delta;PAB is a right-angled isosceles triangle with PA = PB = 5 cm.`, `AB = &radic;<span class="sqrt">5<sup>2</sup> + 5<sup>2</sup></span> = 5&radic;<span class="sqrt">2</span> cm.`], final: `(b) 5√2 cm` },
+      { id: '2024-1M-17', year: 2024, ch: 'ch5', marks: 1, q: `The common difference of an AP in which <var>a</var><sub>15</sub> &minus; <var>a</var><sub>11</sub> = 48 is:`, opts: [`12`, `16`, `−12`, `−16`], ans: 0, steps: [`(<var>a</var> + 14<var>d</var>) &minus; (<var>a</var> + 10<var>d</var>) = 4<var>d</var> = 48 &rArr; <var>d</var> = 12.`], final: `(a) 12` },
+      { id: '2024-1M-18', year: 2024, ch: 'ch1', marks: 1, q: `If HCF(2520, 6600) = 40 and LCM(2520, 6600) = 252 &times; <var>k</var>, then <var>k</var> is:`, opts: [`1650`, `1600`, `165`, `1625`], ans: 0, steps: [`40 &times; 252<var>k</var> = 2520 &times; 6600 &rArr; <var>k</var> = (10 &times; 6600)/40 = 1650.`], final: `(a) 1650` },
+      { id: '2024-2M-1', year: 2024, ch: 'ch1', marks: 2, q: `Can the number 15<sup><var>n</var></sup>, <var>n</var> being a natural number, end with the digit 0? Give reasons.`, steps: [`15<sup><var>n</var></sup> = (3 &times; 5)<sup><var>n</var></sup> = 3<sup><var>n</var></sup> &times; 5<sup><var>n</var></sup>.`, `Prime factor 2 is missing. By uniqueness of prime factorisation, 15<sup><var>n</var></sup> cannot end with 0.`], final: `No, cannot end with 0` },
+      { id: '2024-2M-2', year: 2024, ch: 'ch3', marks: 2, q: `Solve algebraically: 7<var>x</var> &minus; 2<var>y</var> = 5 and 8<var>x</var> + 7<var>y</var> = 15.`, steps: [`Multiply Eq 1 by 7 (49<var>x</var> &minus; 14<var>y</var> = 35) and Eq 2 by 2 (16<var>x</var> + 14<var>y</var> = 30).`, `Add: 65<var>x</var> = 65 &rArr; <var>x</var> = 1. Substitute into Eq 1: 7 &minus; 2<var>y</var> = 5 &rArr; <var>y</var> = 1.`], final: `x = 1, y = 1` },
+      { id: '2024-2M-3', year: 2024, ch: 'ch14', marks: 2, q: `In a pack of 52 playing cards, one black card is lost. Find the probability that a card drawn at random from the remaining cards is the queen of hearts.`, steps: [`Remaining cards = 52 &minus; 1 = 51.`, `Since the lost card is black, the red Queen of Hearts is still present (1 favourable outcome).`, `P(Queen of Hearts) = 1 / 51.`], final: `1 / 51` },
+      { id: '2024-2M-4', year: 2024, ch: 'ch8', marks: 2, q: `Evaluate: 2&radic;<span class="sqrt">2</span> cos 45&deg; sin 30&deg; + 2&radic;<span class="sqrt">3</span> cos 30&deg;.`, steps: [`Term 1 = 2&radic;<span class="sqrt">2</span> &times; (1/&radic;<span class="sqrt">2</span>) &times; (1/2) = 1.`, `Term 2 = 2&radic;<span class="sqrt">3</span> &times; (&radic;<span class="sqrt">3</span>/2) = 3. Sum = 1 + 3 = 4.`], final: `4` },
+      { id: '2024-2M-5', year: 2024, ch: 'ch6', marks: 2, q: `In quadrilateral ABCD, diagonal BD bisects both &ang;B and &ang;D. Prove that (i) &Delta;ABD &sim; &Delta;CBD and (ii) AB = BC.`, steps: [`In &Delta;ABD and &Delta;CBD: &ang;ABD = &ang;CBD and &ang;ADB = &ang;CDB.`, `By AA similarity, &Delta;ABD &sim; &Delta;CBD.`, `Therefore AB / CB = BD / BD = 1 &rArr; AB = BC.`], final: `Hence Proved` },
+      { id: '2024-2M-6', year: 2024, ch: 'ch1', marks: 2, q: `Prove that 5 &minus; 2&radic;<span class="sqrt">3</span> is an irrational number, given that &radic;<span class="sqrt">3</span> is irrational.`, steps: [`Assume 5 &minus; 2&radic;<span class="sqrt">3</span> = <var>a</var>/<var>b</var> (rational, <var>b</var> &ne; 0).`, `Rearranging gives &radic;<span class="sqrt">3</span> = (5<var>b</var> &minus; <var>a</var>) / (2<var>b</var>), which is rational.`, `This contradicts that &radic;<span class="sqrt">3</span> is irrational.`], final: `Hence Proved` },
+      { id: '2024-2M-7', year: 2024, ch: 'ch7', marks: 2, q: `In what ratio is the line segment joining (3, &minus;5) and (&minus;1, 6) divided by the line <var>y</var> = <var>x</var>?`, steps: [`Let line <var>y</var> = <var>x</var> divide the segment in ratio <var>k</var> : 1.`, `<var>x</var> = (&minus;<var>k</var> + 3)/(<var>k</var> + 1) and <var>y</var> = (6<var>k</var> &minus; 5)/(<var>k</var> + 1).`, `Since <var>y</var> = <var>x</var>: 6<var>k</var> &minus; 5 = &minus;<var>k</var> + 3 &rArr; 7<var>k</var> = 8 &rArr; <var>k</var> = 8/7.`], final: `8 : 7` },
+      { id: '2024-3M-1', year: 2024, ch: 'ch7', marks: 3, q: `Find the ratio in which P(8/5, <var>y</var>) divides the segment joining A(1, 2) and B(2, 3). Also find <var>y</var>.`, steps: [`(2<var>k</var> + 1)/(<var>k</var> + 1) = 8/5 &rArr; 10<var>k</var> + 5 = 8<var>k</var> + 8 &rArr; 2<var>k</var> = 3 &rArr; Ratio = 3 : 2.`, `<var>y</var> = (3(3) + 2(2)) / (3 + 2) = (9 + 4)/5 = 13/5.`], final: `Ratio = 3 : 2, y = 13/5` },
+      { id: '2024-3M-2', year: 2024, ch: 'ch1', marks: 3, q: `In a teachers' workshop, the numbers of French, Hindi, and English teachers are 48, 80, and 144 respectively. Find the minimum number of rooms required if each room seats the same number of teachers of the same subject.`, steps: [`Max teachers per room = HCF(48, 80, 144) = 2<sup>4</sup> = 16.`, `Rooms = 48/16 + 80/16 + 144/16 = 3 + 5 + 9 = 17 rooms.`], final: `17 rooms` },
+      { id: '2024-3M-3', year: 2024, ch: 'ch8', marks: 3, q: `Prove that <span class="frac"><span>tan&theta;</span><span>1 &minus; cot&theta;</span></span> + <span class="frac"><span>cot&theta;</span><span>1 &minus; tan&theta;</span></span> = 1 + sec&theta; cosec&theta;.`, steps: [`Write cot&theta; = 1/tan&theta;: LHS = (tan<sup>3</sup>&theta; &minus; 1) / [tan&theta;(tan&theta; &minus; 1)].`, `Factorise a<sup>3</sup> &minus; 1 = (a &minus; 1)(a<sup>2</sup> + a + 1): simplifies to tan&theta; + 1 + cot&theta;.`, `Convert to sin, cos: 1 + (sin<sup>2</sup>&theta; + cos<sup>2</sup>&theta;)/(sin&theta; cos&theta;) = 1 + sec&theta; cosec&theta;.`], final: `Hence Proved` },
+      { id: '2024-3M-4', year: 2024, ch: 'ch3', marks: 3, q: `Three years ago, Rashmi was thrice as old as Nazma. Ten years later, Rashmi will be twice as old as Nazma. Find their present ages.`, steps: [`Eq 1: <var>x</var> &minus; 3 = 3(<var>y</var> &minus; 3) &rArr; <var>x</var> &minus; 3<var>y</var> = &minus;6.`, `Eq 2: <var>x</var> + 10 = 2(<var>y</var> + 10) &rArr; <var>x</var> &minus; 2<var>y</var> = 10.`, `Subtract Eq 1 from Eq 2: <var>y</var> = 16, and <var>x</var> = 42.`], final: `Rashmi: 42 years, Nazma: 16 years` },
+      { id: '2024-4M-1', year: 2024, ch: 'ch4', marks: 4, q: `<strong>Case Study (Floor Tiling):</strong> A rectangular floor can be tiled with 200 square tiles of side <var>x</var> units. Increasing side length by 1 unit requires only 128 tiles.<br>(i) Form the equation. (1M)<br>(ii) Write in standard form. (1M)<br>(iii) Find <var>x</var>. (2M)`, steps: [`(i) 200<var>x</var><sup>2</sup> = 128(<var>x</var> + 1)<sup>2</sup>.`, `(ii) 72<var>x</var><sup>2</sup> &minus; 256<var>x</var> &minus; 128 = 0 &rArr; 9<var>x</var><sup>2</sup> &minus; 32<var>x</var> &minus; 16 = 0.`, `(iii) (9<var>x</var> + 4)(<var>x</var> &minus; 4) = 0 &rArr; <var>x</var> = 4 units.`], final: `(i) 200x² = 128(x+1)²; (ii) 9x² − 32x − 16 = 0; (iii) x = 4` },
+      { id: '2024-4M-2', year: 2024, ch: 'ch2', marks: 4, q: `<strong>Case Study (Ball Throw):</strong> Height of a ball is <var>h</var>(<var>t</var>) = 25<var>t</var> &minus; 5<var>t</var><sup>2</sup>.<br>(i) Write zeroes. (1M)<br>(ii) Find maximum height. (1M)<br>(iii) Time to reach 30 m height. (2M)`, steps: [`(i) 5<var>t</var>(5 &minus; <var>t</var>) = 0 &rArr; <var>t</var> = 0, 5 s.`, `(ii) Vertex at <var>t</var> = 2.5 s; <var>h</var>(2.5) = 25(2.5) &minus; 5(6.25) = 31.25 m.`, `(iii) 25<var>t</var> &minus; 5<var>t</var><sup>2</sup> = 30 &rArr; <var>t</var><sup>2</sup> &minus; 5<var>t</var> + 6 = 0 &rArr; <var>t</var> = 2 s and 3 s.`], final: `(i) 0, 5 s; (ii) 31.25 m; (iii) t = 2 s, 3 s` },
+      { id: '2024-5M-1', year: 2024, ch: 'ch5', marks: 5, q: `The sum of the 1st and 8th terms of an AP is 32 and their product is 60. Find the first term, common difference, and sum of its first 20 terms.`, steps: [`2<var>a</var> + 7<var>d</var> = 32 and <var>a</var>(32 &minus; <var>a</var>) = 60 &rArr; <var>a</var><sup>2</sup> &minus; 32<var>a</var> + 60 = 0.`, `(<var>a</var> &minus; 2)(<var>a</var> &minus; 30) = 0 &rArr; <var>a</var> = 2, <var>d</var> = 4 (or <var>a</var> = 30, <var>d</var> = &minus;4).`, `For <var>a</var> = 2, <var>d</var> = 4: S<sub>20</sub> = 10[4 + 76] = 800.`], final: `a = 2, d = 4, S₂₀ = 800` },
+      { id: '2024-5M-2', year: 2024, ch: 'ch13', marks: 5, q: `Calculate the mean marks of 100 students:<br><table><tr><th>Marks</th><td>0–10</td><td>10–20</td><td>20–30</td><td>30–40</td><td>40–50</td></tr><tr><th>Students</th><td>12</td><td>23</td><td>34</td><td>25</td><td>6</td></tr></table>`, steps: [`Class marks <var>x</var><sub>i</sub>: 5, 15, 25, 35, 45.`, `&Sigma;f<sub>i</sub>x<sub>i</sub> = 60 + 345 + 850 + 875 + 270 = 2400.`, `Mean = 2400 / 100 = 24 marks.`], final: `Mean = 24 marks` },
+
+      // --- 2025 ---
+      { id: '2025-1M-1', year: 2025, ch: 'ch1', marks: 1, q: `If <var>x</var> = <var>a</var><var>b</var><sup>3</sup> and <var>y</var> = <var>a</var><sup>3</sup><var>b</var> (<var>a</var>, <var>b</var> prime), then [HCF(<var>x</var>, <var>y</var>) &minus; LCM(<var>x</var>, <var>y</var>)] equals:`, opts: [`1 − a³b³`, `ab(1 − ab)`, `ab − a⁴b⁴`, `ab(1 − ab)(1 + ab)`], ans: 3, steps: [`HCF = ab, LCM = a<sup>3</sup>b<sup>3</sup>.`, `Difference = ab &minus; a<sup>3</sup>b<sup>3</sup> = ab(1 &minus; a<sup>2</sup>b<sup>2</sup>) = ab(1 &minus; ab)(1 + ab).`], final: `(d) ab(1 − ab)(1 + ab)` },
+      { id: '2025-1M-2', year: 2025, ch: 'ch1', marks: 1, q: `The value of (1 + &radic;<span class="sqrt">3</span>)<sup>2</sup> &minus; (1 &minus; &radic;<span class="sqrt">3</span>)<sup>2</sup> is:`, opts: [`a positive rational number`, `a negative integer`, `a positive irrational number`, `a negative irrational number`], ans: 2, steps: [`Using (A + B)<sup>2</sup> &minus; (A &minus; B)<sup>2</sup> = 4AB: 4(1)(&radic;<span class="sqrt">3</span>) = 4&radic;<span class="sqrt">3</span>.`, `4&radic;<span class="sqrt">3</span> is a positive irrational number.`], final: `(c) a positive irrational number` },
+      { id: '2025-1M-3', year: 2025, ch: 'ch1', marks: 1, q: `The value of (&radic;<span class="sqrt">3</span> + 2)<sup>2</sup> + (&radic;<span class="sqrt">3</span> &minus; 2)<sup>2</sup> is:`, opts: [`a positive rational number`, `a negative rational number`, `a positive irrational number`, `a negative irrational number`], ans: 0, steps: [`Using (A + B)<sup>2</sup> + (A &minus; B)<sup>2</sup> = 2(A<sup>2</sup> + B<sup>2</sup>): 2(3 + 4) = 14.`], final: `(a) a positive rational number` },
+      { id: '2025-1M-4', year: 2025, ch: 'ch1', marks: 1, q: `Let <var>x</var> = <var>a</var><sup>2</sup><var>b</var><sup>3</sup><var>c</var><sup><var>n</var></sup> and <var>y</var> = <var>a</var><sup>3</sup><var>b</var><sup><var>m</var></sup><var>c</var><sup>2</sup> (<var>a</var>, <var>b</var>, <var>c</var> prime). If LCM(<var>x</var>, <var>y</var>) = <var>a</var><sup>3</sup><var>b</var><sup>4</sup><var>c</var><sup>3</sup>, then <var>m</var> + <var>n</var> =`, opts: [`10`, `7`, `6`, `5`], ans: 1, steps: [`max(3, <var>m</var>) = 4 &rArr; <var>m</var> = 4; max(<var>n</var>, 2) = 3 &rArr; <var>n</var> = 3.`, `<var>m</var> + <var>n</var> = 4 + 3 = 7.`], final: `(b) 7` },
+      { id: '2025-1M-5', year: 2025, ch: 'ch1', marks: 1, q: `If <var>x</var> = LCM(4, 6, 8), <var>y</var> = LCM(3, 5, 7), and <var>p</var> = LCM(<var>x</var>, <var>y</var>), which of the following is true?`, opts: [`p = 35x`, `p = 4y`, `p = 8x`, `p = 16y`], ans: 0, steps: [`<var>x</var> = 24, <var>y</var> = 105, <var>p</var> = LCM(24, 105) = 840 = 35 &times; 24 = 35<var>x</var>.`], final: `(a) p = 35x` },
+      { id: '2025-1M-6', year: 2025, ch: 'ch1', marks: 1, q: `The least number which is a perfect square and is divisible by each of 16, 20, and 50 is:`, opts: [`1200`, `100`, `3600`, `2400`], ans: 2, steps: [`LCM(16, 20, 50) = 400 = 20<sup>2</sup>.`, `Among the given options, 3600 (= 60<sup>2</sup> = 9 &times; 400) is a perfect square divisible by all three.`], final: `(c) 3600` },
+      { id: '2025-1M-7', year: 2025, ch: 'ch1', marks: 1, q: `If HCF(98, 28) = <var>m</var> and LCM(98, 28) = <var>n</var>, then <var>n</var> &minus; 7<var>m</var> is:`, opts: [`0`, `28`, `98`, `198`], ans: 2, steps: [`m = HCF(98, 28) = 14; n = LCM(98, 28) = 196.`, `n &minus; 7m = 196 &minus; 7(14) = 98.`], final: `(c) 98` },
+      { id: '2025-1M-8', year: 2025, ch: 'ch2', marks: 1, q: `Which statement is true for a polynomial <var>p</var>(<var>x</var>) of degree 3?`, opts: [`at most two distinct zeroes`, `at least two distinct zeroes`, `exactly three distinct zeroes`, `at most three distinct zeroes`], ans: 3, steps: [`A real polynomial of degree <var>n</var> has at most <var>n</var> distinct real zeroes.`], final: `(d) p(x) has at most three distinct zeroes` },
+      { id: '2025-1M-9', year: 2025, ch: 'ch2', marks: 1, q: `If &alpha;, &beta; are zeroes of 3<var>x</var><sup>2</sup> + 6<var>x</var> + <var>k</var> such that &alpha;<sup>2</sup> + &beta;<sup>2</sup> + &alpha;&beta; = 8/3, then <var>k</var> =`, opts: [`8`, `−8`, `4`, `−4`], ans: 2, steps: [`&alpha; + &beta; = &minus;2, &alpha;&beta; = <var>k</var>/3.`, `(&alpha; + &beta;)<sup>2</sup> &minus; &alpha;&beta; = 4 &minus; <var>k</var>/3 = 8/3 &rArr; <var>k</var>/3 = 4/3 &rArr; <var>k</var> = 4.`], final: `(c) 4` },
+      { id: '2025-1M-10', year: 2025, ch: 'ch2', marks: 1, q: `If one zero of <var>p</var>(<var>x</var>) = <var>x</var><sup>2</sup> &minus; <var>x</var> &minus; (2 + 2<var>k</var>) is &minus;4, then <var>k</var> =`, opts: [`3`, `9`, `6`, `−9`], ans: 1, steps: [`p(&minus;4) = 0 &rArr; 16 + 4 &minus; (2 + 2<var>k</var>) = 0 &rArr; 18 = 2<var>k</var> &rArr; <var>k</var> = 9.`], final: `(b) 9` },
+      { id: '2025-1M-11', year: 2025, ch: 'ch3', marks: 1, q: `If <var>x</var> = 1, <var>y</var> = 2 is a solution of 2<var>x</var> &minus; 3<var>y</var> + <var>a</var> = 0 and 2<var>x</var> + 3<var>y</var> &minus; <var>b</var> = 0, then:`, opts: [`a = 2b`, `2a = b`, `a + 2b = 0`, `2a + b = 0`], ans: 1, steps: [`2(1) &minus; 3(2) + <var>a</var> = 0 &rArr; <var>a</var> = 4; 2(1) + 3(2) &minus; <var>b</var> = 0 &rArr; <var>b</var> = 8.`, `Thus <var>b</var> = 2<var>a</var>.`], final: `(b) 2a = b` },
+      { id: '2025-1M-12', year: 2025, ch: 'ch3', marks: 1, q: `The system 6<var>x</var> + <var>y</var> = 3<var>k</var> and 36<var>x</var> + 6<var>y</var> = 3 has infinitely many solutions if <var>k</var> =`, opts: [`6`, `1/6`, `1/36`, `1`], ans: 1, steps: [`6/36 = 1/6 = 3<var>k</var>/3 &rArr; <var>k</var> = 1/6.`], final: `(b) 1/6` },
+      { id: '2025-1M-13', year: 2025, ch: 'ch4', marks: 1, q: `The value of <var>a</var> for which <var>a</var><var>x</var><sup>2</sup> + <var>x</var> + <var>a</var> = 0 has equal and positive roots is:`, opts: [`2`, `−2`, `1/2`, `−1/2`], ans: 3, steps: [`Equal roots: D = 1 &minus; 4<var>a</var><sup>2</sup> = 0 &rArr; <var>a</var> = &plusmn;1/2.`, `Root <var>x</var> = &minus;1/(2<var>a</var>) &gt; 0 requires <var>a</var> &lt; 0, so <var>a</var> = &minus;1/2.`], final: `(d) −1/2` },
+      { id: '2025-1M-14', year: 2025, ch: 'ch5', marks: 1, q: `Three numbers in AP have the sum 30. What is its middle term?`, opts: [`4`, `10`, `16`, `8`], ans: 1, steps: [`Let terms be (<var>a</var> &minus; <var>d</var>), <var>a</var>, (<var>a</var> + <var>d</var>). Sum = 3<var>a</var> = 30 &rArr; <var>a</var> = 10.`], final: `(b) 10` },
+      { id: '2025-1M-15', year: 2025, ch: 'ch5', marks: 1, q: `The 9th term from the end of the AP 5, 9, 13, &hellip;, 185 is:`, opts: [`135`, `125`, `115`, `153`], ans: 3, steps: [`L = 185, d = 4. Term = L &minus; (9 &minus; 1)d = 185 &minus; 32 = 153.`], final: `(d) 153` },
+      { id: '2025-1M-16', year: 2025, ch: 'ch7', marks: 1, q: `Points P, Q, R divide line segment AB into four equal parts. Point Q divides PB in ratio:`, opts: [`1 : 3`, `2 : 3`, `1 : 2`, `1 : 1`], ans: 2, steps: [`AP = PQ = QR = RB = <var>x</var>. So PQ = <var>x</var> and QB = 2<var>x</var> &rArr; 1 : 2.`], final: `(c) 1 : 2` },
+      { id: '2025-1M-17', year: 2025, ch: 'ch7', marks: 1, q: `The endpoints of a diameter of a circle are (5, 2) and (5, &minus;2). The radius of the circle is:`, opts: [`±2`, `2`, `4`, `±4`], ans: 1, steps: [`Diameter = &radic;<span class="sqrt">0 + (&minus;4)<sup>2</sup></span> = 4 &rArr; Radius = 2 units (positive).`], final: `(b) 2` },
+      { id: '2025-1M-18', year: 2025, ch: 'ch8', marks: 1, q: `If 7 cos<sup>2</sup>&theta; + 3 sin<sup>2</sup>&theta; = 4, then &theta; (0&deg; &le; &theta; &le; 90&deg;) is:`, opts: [`30°`, `45°`, `60°`, `90°`], ans: 2, steps: [`4 cos<sup>2</sup>&theta; + 3(cos<sup>2</sup>&theta; + sin<sup>2</sup>&theta;) = 4 &rArr; 4 cos<sup>2</sup>&theta; = 1 &rArr; cos&theta; = 1/2 &rArr; &theta; = 60&deg;.`], final: `(c) 60°` },
+      { id: '2025-1M-19', year: 2025, ch: 'ch8', marks: 1, q: `The value of (tan A cosec A)<sup>2</sup> &minus; (sin A sec A)<sup>2</sup> is:`, opts: [`0`, `1`, `−1`, `2`], ans: 1, steps: [`tan A cosec A = sec A; sin A sec A = tan A.`, `sec<sup>2</sup>A &minus; tan<sup>2</sup>A = 1.`], final: `(b) 1` },
+      { id: '2025-1M-20', year: 2025, ch: 'ch9', marks: 1, q: `A peacock sitting on top of a 10 m tree observes a snake 10&radic;<span class="sqrt">3</span> m away from the base. Angle of depression is:`, opts: [`30°`, `45°`, `60°`, `90°`], ans: 0, steps: [`tan&theta; = 10 / (10&radic;<span class="sqrt">3</span>) = 1/&radic;<span class="sqrt">3</span> &rArr; &theta; = 30&deg;.`], final: `(a) 30°` },
+      { id: '2025-1M-21', year: 2025, ch: 'ch10', marks: 1, q: `Tangents PA, PB to a circle from P are inclined at 80&deg;. Then &ang;POA =`, opts: [`40°`, `50°`, `60°`, `80°`], ans: 1, steps: [`&ang;APO = 40&deg;; in right &Delta;OAP, &ang;POA = 90&deg; &minus; 40&deg; = 50&deg;.`], final: `(b) 50°` },
+      { id: '2025-1M-22', year: 2025, ch: 'ch13', marks: 1, q: `What is the mode if median and mean are 9.6 and 10.5 respectively?`, opts: [`7.8`, `12.3`, `8.4`, `7`], ans: 0, steps: [`Mode = 3(9.6) &minus; 2(10.5) = 28.8 &minus; 21.0 = 7.8.`], final: `(a) 7.8` },
+      { id: '2025-1M-23', year: 2025, ch: 'ch14', marks: 1, q: `Red balls are 10 more than black balls. P(Red) = 3/5. Total balls in the bag:`, opts: [`50`, `60`, `80`, `40`], ans: 0, steps: [`Let black = <var>x</var>, red = <var>x</var> + 10. (<var>x</var> + 10)/(2<var>x</var> + 10) = 3/5 &rArr; <var>x</var> = 20 &rArr; Total = 50.`], final: `(a) 50` },
+      { id: '2025-1M-24', year: 2025, ch: 'ch14', marks: 1, q: `If P(E) + P(E&#772;) = <var>q</var>, then <var>q</var><sup>2</sup> &minus; 3 =`, opts: [`0`, `2`, `−2`, `1`], ans: 2, steps: [`P(E) + P(E&#772;) = 1 &rArr; <var>q</var> = 1 &rArr; <var>q</var><sup>2</sup> &minus; 3 = 1 &minus; 3 = &minus;2.`], final: `(c) −2` },
+      { id: '2025-2M-1', year: 2025, ch: 'ch2', marks: 2, q: `If zeroes of <var>x</var><sup>2</sup> + <var>a</var><var>x</var> + <var>b</var> are in the ratio 3 : 4, prove that 12<var>a</var><sup>2</sup> = 49<var>b</var>.`, steps: [`Let zeroes be 3<var>k</var>, 4<var>k</var>. Sum: 7<var>k</var> = &minus;<var>a</var> &rArr; <var>k</var> = &minus;<var>a</var>/7.`, `Product: 12<var>k</var><sup>2</sup> = <var>b</var> &rArr; 12(&minus;<var>a</var>/7)<sup>2</sup> = <var>b</var> &rArr; 12<var>a</var><sup>2</sup> = 49<var>b</var>.`], final: `Hence Proved` },
+      { id: '2025-2M-2', year: 2025, ch: 'ch2', marks: 2, q: `If <var>p</var> and <var>q</var> are zeroes of 21<var>y</var><sup>2</sup> &minus; <var>y</var> &minus; 2, find (1 &minus; <var>p</var>)(1 &minus; <var>q</var>).`, steps: [`<var>p</var> + <var>q</var> = 1/21, <var>p</var><var>q</var> = &minus;2/21.`, `(1 &minus; <var>p</var>)(1 &minus; <var>q</var>) = 1 &minus; (<var>p</var> + <var>q</var>) + <var>p</var><var>q</var> = 1 &minus; 1/21 &minus; 2/21 = 18/21 = 6/7.`], final: `6 / 7` },
+      { id: '2025-2M-3', year: 2025, ch: 'ch3', marks: 2, q: `Solve algebraically: 101<var>x</var> + 102<var>y</var> = 304 and 102<var>x</var> + 101<var>y</var> = 305.`, steps: [`Add: 203(<var>x</var> + <var>y</var>) = 609 &rArr; <var>x</var> + <var>y</var> = 3.`, `Subtract: <var>x</var> &minus; <var>y</var> = 1. Adding gives 2<var>x</var> = 4 &rArr; <var>x</var> = 2, <var>y</var> = 1.`], final: `x = 2, y = 1` },
+      { id: '2025-2M-4', year: 2025, ch: 'ch3', marks: 2, q: `In a pair of supplementary angles, the greater exceeds the smaller by 50&deg;. Find both angles.`, steps: [`<var>x</var> + <var>y</var> = 180&deg; and <var>x</var> &minus; <var>y</var> = 50&deg;.`, `2<var>x</var> = 230&deg; &rArr; <var>x</var> = 115&deg;, <var>y</var> = 65&deg;.`], final: `115° and 65°` },
+      { id: '2025-2M-5', year: 2025, ch: 'ch6', marks: 2, q: `In &Delta;ABC, D is on BC such that &ang;ADC = &ang;BAC. Show that CA<sup>2</sup> = CD &middot; CB.`, steps: [`In &Delta;ADC and &Delta;BAC: &ang;ADC = &ang;BAC and &ang;C = &ang;C (common).`, `By AA similarity, &Delta;ADC &sim; &Delta;BAC &rArr; CA / CB = CD / CA &rArr; CA<sup>2</sup> = CD &middot; CB.`], final: `Hence Proved` },
+      { id: '2025-2M-6', year: 2025, ch: 'ch7', marks: 2, q: `Prove that the abscissa of point P equidistant from A(7, 1) and B(3, 5) is 2 more than its ordinate.`, steps: [`PA<sup>2</sup> = PB<sup>2</sup> &rArr; (<var>x</var> &minus; 7)<sup>2</sup> + (<var>y</var> &minus; 1)<sup>2</sup> = (<var>x</var> &minus; 3)<sup>2</sup> + (<var>y</var> &minus; 5)<sup>2</sup>.`, `&minus;14<var>x</var> &minus; 2<var>y</var> + 50 = &minus;6<var>x</var> &minus; 10<var>y</var> + 34 &rArr; &minus;8<var>x</var> + 8<var>y</var> = &minus;16 &rArr; <var>x</var> = <var>y</var> + 2.`], final: `Hence Proved` },
+      { id: '2025-2M-7', year: 2025, ch: 'ch8', marks: 2, q: `If <var>a</var> sec&theta; + <var>b</var> tan&theta; = <var>m</var> and <var>b</var> sec&theta; + <var>a</var> tan&theta; = <var>n</var>, prove <var>a</var><sup>2</sup> + <var>n</var><sup>2</sup> = <var>b</var><sup>2</sup> + <var>m</var><sup>2</sup>.`, steps: [`m<sup>2</sup> &minus; n<sup>2</sup> = a<sup>2</sup>(sec<sup>2</sup>&theta; &minus; tan<sup>2</sup>&theta;) &minus; b<sup>2</sup>(sec<sup>2</sup>&theta; &minus; tan<sup>2</sup>&theta;) = a<sup>2</sup> &minus; b<sup>2</sup>.`, `Rearranging gives a<sup>2</sup> + n<sup>2</sup> = b<sup>2</sup> + m<sup>2</sup>.`], final: `Hence Proved` },
+      { id: '2025-2M-8', year: 2025, ch: 'ch10', marks: 2, q: `Distance of P from the centre of a circular ground is 26 m. Tangent PA = 10 m. Find radius.`, steps: [`OP<sup>2</sup> = OA<sup>2</sup> + PA<sup>2</sup> &rArr; 26<sup>2</sup> = <var>r</var><sup>2</sup> + 10<sup>2</sup>.`, `<var>r</var><sup>2</sup> = 676 &minus; 100 = 576 &rArr; <var>r</var> = 24 m.`], final: `24 m` },
+      { id: '2025-2M-9', year: 2025, ch: 'ch14', marks: 2, q: `Anil and Ashraf were born in December 2010. Find the probability they have: (i) the same birth date, (ii) different dates.`, steps: [`December has 31 days; total pairs = 31 &times; 31.`, `(i) P(Same) = 31 / (31 &times; 31) = 1/31; (ii) P(Different) = 1 &minus; 1/31 = 30/31.`], final: `(i) 1/31, (ii) 30/31` },
+      { id: '2025-3M-1', year: 2025, ch: 'ch1', marks: 3, q: `Prove that &radic;<span class="sqrt">3</span> is an irrational number.`, steps: [`Assume &radic;<span class="sqrt">3</span> = <var>a</var>/<var>b</var> (co-prime integers, <var>b</var> &ne; 0). Then 3<var>b</var><sup>2</sup> = <var>a</var><sup>2</sup> &rArr; 3 | <var>a</var>.`, `Let <var>a</var> = 3<var>c</var> &rArr; <var>b</var><sup>2</sup> = 3<var>c</var><sup>2</sup> &rArr; 3 | <var>b</var>.`, `Contradicts co-primality; hence &radic;<span class="sqrt">3</span> is irrational.`], final: `Hence Proved` },
+      { id: '2025-3M-2', year: 2025, ch: 'ch7', marks: 3, q: `Find the ratio in which the y-axis divides the segment joining (5, 6) and (&minus;1, &minus;4), and find the intersection point.`, steps: [`x<sub>P</sub> = (&minus;<var>k</var> + 5)/(<var>k</var> + 1) = 0 &rArr; <var>k</var> = 5 &rArr; Ratio 5 : 1.`, `y<sub>P</sub> = (5(&minus;4) + 1(6)) / 6 = &minus;14/6 = &minus;7/3.`], final: `Ratio 5 : 1, Point (0, −7/3)` },
+      { id: '2025-3M-3', year: 2025, ch: 'ch8', marks: 3, q: `If sin&theta; + cos&theta; = <var>x</var>, prove sin<sup>4</sup>&theta; + cos<sup>4</sup>&theta; = <span class="frac"><span>2 &minus; (<var>x</var><sup>2</sup> &minus; 1)<sup>2</sup></span><span>2</span></span>.`, steps: [`Square: 1 + 2 sin&theta; cos&theta; = <var>x</var><sup>2</sup> &rArr; sin&theta; cos&theta; = (<var>x</var><sup>2</sup> &minus; 1)/2.`, `sin<sup>4</sup>&theta; + cos<sup>4</sup>&theta; = 1 &minus; 2(sin&theta; cos&theta;)<sup>2</sup> = 1 &minus; (<var>x</var><sup>2</sup> &minus; 1)<sup>2</sup>/2 = [2 &minus; (<var>x</var><sup>2</sup> &minus; 1)<sup>2</sup>]/2.`], final: `Hence Proved` },
+      { id: '2025-3M-4', year: 2025, ch: 'ch10', marks: 3, q: `Tangents TP, TQ are drawn to a circle with centre O. If &ang;OPQ = 15&deg; and &ang;PTQ = &theta;, find sin 2&theta;.`, steps: [`In &Delta;OPQ (OP = OQ), &ang;POQ = 180&deg; &minus; 30&deg; = 150&deg;.`, `&theta; + 150&deg; = 180&deg; &rArr; &theta; = 30&deg; &rArr; sin 2&theta; = sin 60&deg; = &radic;<span class="sqrt">3</span>/2.`], final: `√3 / 2` },
+      { id: '2025-4M-1', year: 2025, ch: 'ch5', marks: 4, q: `<strong>Case Study (Charity Track):</strong> 1st round = 300 m, increases by 50 m per round up to 10 rounds.<br>(i) Write 4th, 5th, 6th terms. (1M)<br>(ii) Distance of 8th round. (1M)<br>(iii) Total distance after 10 rounds. (2M)`, steps: [`(i) a<sub>4</sub> = 450 m, a<sub>5</sub> = 500 m, a<sub>6</sub> = 550 m.`, `(ii) a<sub>8</sub> = 300 + 7(50) = 650 m.`, `(iii) S<sub>10</sub> = 5[600 + 450] = 5250 m (5.25 km).`], final: `(i) 450, 500, 550 m; (ii) 650 m; (iii) 5250 m` },
+      { id: '2025-4M-2', year: 2025, ch: 'ch9', marks: 4, q: `<strong>Case Study (Amrita Lighthouse):</strong> Angle of elevation to top from base level = 60&deg;. From a deck 40 m higher = 45&deg;.<br>(i) Express horizontal distance <var>x</var> in terms of height <var>h</var> above deck. (1M)<br>(ii) Calculate total height CE (&radic;<span class="sqrt">3</span> = 1.73). (2M)`, steps: [`(i) tan 45&deg; = <var>h</var>/<var>x</var> = 1 &rArr; <var>x</var> = <var>h</var>.`, `(ii) tan 60&deg; = (<var>h</var> + 40)/<var>h</var> &rArr; &radic;<span class="sqrt">3</span><var>h</var> = <var>h</var> + 40 &rArr; <var>h</var> = 40/(&radic;<span class="sqrt">3</span> &minus; 1) = 20(&radic;<span class="sqrt">3</span> + 1) = 54.6 m.`, `Total Height CE = 54.6 + 40 = 94.6 m.`], final: `(i) x = h; (ii) 94.6 m` },
+      { id: '2025-5M-1', year: 2025, ch: 'ch4', marks: 5, q: `Perimeter of a right-angled triangle is 60 cm and its hypotenuse is 25 cm. Find the other two sides.`, steps: [`<var>x</var> + <var>y</var> + 25 = 60 &rArr; <var>y</var> = 35 &minus; <var>x</var>.`, `<var>x</var><sup>2</sup> + (35 &minus; <var>x</var>)<sup>2</sup> = 625 &rArr; <var>x</var><sup>2</sup> &minus; 35<var>x</var> + 300 = 0 &rArr; (<var>x</var> &minus; 15)(<var>x</var> &minus; 20) = 0.`], final: `15 cm and 20 cm` },
+      { id: '2025-5M-2', year: 2025, ch: 'ch13', marks: 5, q: `Find mean and mode for 68 consumers' electricity consumption:<br><table><tr><th>Units</th><td>65–85</td><td>85–105</td><td>105–125</td><td>125–145</td><td>145–165</td><td>165–185</td><td>185–205</td></tr><tr><th>Consumers</th><td>4</td><td>5</td><td>13</td><td>20</td><td>14</td><td>8</td><td>4</td></tr></table>`, steps: [`&Sigma;f<sub>i</sub>x<sub>i</sub> = 300 + 475 + 1495 + 2700 + 2170 + 1400 + 780 = 9320; Mean = 9320 / 68 &approx; 137.06 units.`, `Modal class 125–145: Mode = 125 + [(20 &minus; 13)/(40 &minus; 27)] &times; 20 = 125 + 10.77 = 135.77 units.`], final: `Mean = 137.06 units, Mode = 135.77 units` },
+
+      // --- ADDITIONAL SYLLABUS COVERAGE FOR CH 11 (AREAS RELATED TO CIRCLES) ---
+      { id: '2024-2M-8', year: 2024, ch: 'ch11', marks: 2, q: `A sector of a circle of radius 14 cm has a central angle of 60&deg;. Find the area of the minor sector and length of its arc. (Use &pi; = 22/7)`, steps: [`Arc length <var>l</var> = (&theta;/360&deg;) &times; 2&pi;<var>r</var> = (60/360) &times; 2 &times; (22/7) &times; 14 = 44/3 &approx; 14.67 cm.`, `Area = (&theta;/360&deg;) &times; &pi;<var>r</var><sup>2</sup> = (1/6) &times; (22/7) &times; 196 = 308/3 &approx; 102.67 cm<sup>2</sup>.`], final: `Arc = 44/3 cm, Area = 308/3 cm²` },
+      { id: '2023-3M-4', year: 2023, ch: 'ch11', marks: 3, q: `A chord of a circle of radius 10 cm subtends a right angle at the centre. Find the area of the corresponding minor segment. (Use &pi; = 3.14)`, steps: [`Area of sector = (90/360) &times; 3.14 &times; 10<sup>2</sup> = 78.5 cm<sup>2</sup>.`, `Area of right triangle = &frac12; &times; 10 &times; 10 = 50 cm<sup>2</sup>.`, `Area of minor segment = 78.5 &minus; 50 = 28.5 cm<sup>2</sup>.`], final: `28.5 cm²` }
+    ];
+
+    // =========================================================================
+    // 3. STATE MANAGEMENT
+    // =========================================================================
+    let appState = {
+      theme: 'light',
+      activeFormulaCh: 'ch1',
+      formulaSearch: '',
+      trigHighlightCol: -1,
+      years: [],
+      marks: [],
+      chapters: [],
+      search: '',
+      statusFilter: 'all',
+      revisedIds: [],
+      openSolutionIds: [],
+      mcqSelections: {}
+    };
+
+    const YEARS = [2021, 2022, 2023, 2024, 2025];
+    const MARK_TYPES = [
+      { value: 1, label: `1 Mark MCQs` },
+      { value: 2, label: `2 Marks Short` },
+      { value: 3, label: `3 Marks Short` },
+      { value: 4, label: `4 Marks Case Studies` },
+      { value: 5, label: `5 Marks Long` }
+    ];
+
+    async function persistState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+        try {
+          await window.notebookAppApi.setAppState({
+            theme: appState.theme,
+            activeFormulaCh: appState.activeFormulaCh,
+            revisedIds: appState.revisedIds,
+            mcqSelections: appState.mcqSelections,
+            years: appState.years,
+            marks: appState.marks,
+            chapters: appState.chapters
+          });
+        } catch (e) { /* ignore transient shim error */ }
+      }
+    }
+
+    // =========================================================================
+    // 4. THEME TOGGLE
+    // =========================================================================
+    function applyTheme(theme) {
+      appState.theme = theme === 'dark' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', appState.theme);
+      const icon = document.getElementById('theme-icon');
+      const label = document.getElementById('theme-label');
+      if (icon) icon.innerHTML = appState.theme === 'dark' ? '&#9728;' : '&#9790;';
+      if (label) label.textContent = appState.theme === 'dark' ? 'Light Mode' : 'Dark Mode';
+    }
+
+    function toggleTheme() {
+      applyTheme(appState.theme === 'dark' ? 'light' : 'dark');
+      persistState();
+    }
+
+    // =========================================================================
+    // 5. OVERVIEW ANALYTICS & PROGRESS
+    // =========================================================================
+    function renderOverview() {
+      const totalEl = document.getElementById('kpi-total');
+      const revEl = document.getElementById('kpi-revised');
+      const subEl = document.getElementById('kpi-revised-sub');
+      const barEl = document.getElementById('kpi-progress-bar');
+
+      const total = QUESTIONS.length;
+      const revisedCount = appState.revisedIds.length;
+      const pct = total ? Math.round((revisedCount / total) * 100) : 0;
+
+      if (totalEl) totalEl.textContent = String(total);
+      if (revEl) revEl.textContent = pct + '%';
+      if (subEl) subEl.textContent = `${revisedCount} of ${total} questions marked revised`;
+      if (barEl) barEl.style.width = pct + '%';
+
+      const yWrap = document.getElementById('year-dist-bars');
+      if (yWrap) {
+        const yCounts = YEARS.map(y => ({ label: String(y), count: QUESTIONS.filter(q => q.year === y).length }));
+        const maxY = Math.max(...yCounts.map(d => d.count), 1);
+        yWrap.innerHTML = yCounts.map(d => `
+          <div class="dist-row">
+            <span>${d.label}</span>
+            <div class="dist-track"><div class="dist-bar" style="width:${Math.round((d.count / maxY) * 100)}%"></div></div>
+            <span style="text-align:right;">${d.count}</span>
+          </div>
+        `).join('');
+      }
+
+      const mWrap = document.getElementById('marks-dist-bars');
+      if (mWrap) {
+        const mCounts = MARK_TYPES.map(m => ({ label: `${m.value} Mark`, count: QUESTIONS.filter(q => q.marks === m.value).length }));
+        const maxM = Math.max(...mCounts.map(d => d.count), 1);
+        mWrap.innerHTML = mCounts.map(d => `
+          <div class="dist-row">
+            <span>${d.label}</span>
+            <div class="dist-track"><div class="dist-bar dist-bar-gold" style="width:${Math.round((d.count / maxM) * 100)}%"></div></div>
+            <span style="text-align:right;">${d.count}</span>
+          </div>
+        `).join('');
+      }
+    }
+
+    // =========================================================================
+    // 6. FORMULA REVISION SECTION
+    // =========================================================================
+    function filterFormulaChapters(val) {
+      appState.formulaSearch = val.trim().toLowerCase();
+      renderFormulaSidebar();
+    }
+
+    function selectFormulaChapter(chId) {
+      appState.activeFormulaCh = chId;
+      renderFormulaSidebar();
+      renderFormulaStage();
+      persistState();
+    }
+
+    function highlightTrigCol(colIdx) {
+      appState.trigHighlightCol = appState.trigHighlightCol === colIdx ? -1 : colIdx;
+      renderFormulaStage();
+    }
+
+    function jumpToChapterQuestions(chId) {
+      appState.chapters = [chId];
+      renderFilterChips();
+      renderQuestions();
+      const bankEl = document.getElementById('bank-section');
+      if (bankEl) bankEl.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function renderFormulaSidebar() {
+      const list = document.getElementById('formula-chapter-list');
+      if (!list) return;
+      const q = appState.formulaSearch;
+      const filtered = CHAPTERS.filter(ch => {
+        if (!q) return true;
+        const text = (ch.name + ' ' + ch.summary + ' ' + ch.formulas.map(f => f.name + ' ' + f.note).join(' ')).toLowerCase();
+        return text.includes(q);
+      });
+
+      if (filtered.length === 0) {
+        list.innerHTML = `<p class="formula-note">No chapters match "${escapeHtml(appState.formulaSearch)}".</p>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(ch => {
+        const active = ch.id === appState.activeFormulaCh ? 'is-active' : '';
+        const qCount = QUESTIONS.filter(item => item.ch === ch.id).length;
+        return `
+          <button type="button" class="ch-btn ${active}" onclick="selectFormulaChapter('${ch.id}')">
+            <span><span class="ch-num">${String(ch.num).padStart(2, '0')}</span> ${escapeHtml(ch.name)}</span>
+            <span class="ch-count">${qCount} Qs</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderFormulaStage() {
+      const stage = document.getElementById('formula-stage');
+      if (!stage) return;
+      const ch = CHAPTERS.find(c => c.id === appState.activeFormulaCh) || CHAPTERS[0];
+      const qCount = QUESTIONS.filter(item => item.ch === ch.id).length;
+
+      let extraHtml = '';
+      if (ch.theorem) {
+        extraHtml += `
+          <div class="theorem-box">
+            <div class="theorem-title">${ch.theorem.title}</div>
+            <ol class="sol-steps">
+              ${ch.theorem.steps.map(s => `<li>${s}</li>`).join('')}
+            </ol>
+          </div>
+        `;
+      }
+
+      if (ch.trigTable) {
+        const angles = [`0°`, `30°`, `45°`, `60°`, `90°`];
+        const rows = [
+          [`sin &theta;`, `0`, `<span class="frac"><span>1</span><span>2</span></span>`, `<span class="frac"><span>1</span><span>&radic;<span class="sqrt">2</span></span></span>`, `<span class="frac"><span>&radic;<span class="sqrt">3</span></span><span>2</span></span>`, `1`],
+          [`cos &theta;`, `1`, `<span class="frac"><span>&radic;<span class="sqrt">3</span></span><span>2</span></span>`, `<span class="frac"><span>1</span><span>&radic;<span class="sqrt">2</span></span></span>`, `<span class="frac"><span>1</span><span>2</span></span>`, `0`],
+          [`tan &theta;`, `0`, `<span class="frac"><span>1</span><span>&radic;<span class="sqrt">3</span></span></span>`, `1`, `&radic;<span class="sqrt">3</span>`, `Not Defined`],
+          [`cosec &theta;`, `Not Defined`, `2`, `&radic;<span class="sqrt">2</span>`, `<span class="frac"><span>2</span><span>&radic;<span class="sqrt">3</span></span></span>`, `1`],
+          [`sec &theta;`, `1`, `<span class="frac"><span>2</span><span>&radic;<span class="sqrt">3</span></span></span>`, `&radic;<span class="sqrt">2</span>`, `2`, `Not Defined`],
+          [`cot &theta;`, `Not Defined`, `&radic;<span class="sqrt">3</span>`, `1`, `<span class="frac"><span>1</span><span>&radic;<span class="sqrt">3</span></span></span>`, `0`]
+        ];
+        extraHtml += `
+          <div class="theorem-box">
+            <div class="theorem-title">Interactive Standard Trigonometric Values Table (Click an Angle to Highlight)</div>
+            <div class="chip-group">
+              ${angles.map((a, idx) => `<button type="button" class="chip chip-gold ${appState.trigHighlightCol === idx ? 'is-selected' : ''}" onclick="highlightTrigCol(${idx})">&theta; = ${a}</button>`).join('')}
+            </div>
+            <div class="table-wrap">
+              <table class="ref-table">
+                <thead>
+                  <tr><th>Ratio</th>${angles.map(a => `<th>${a}</th>`).join('')}</tr>
+                </thead>
+                <tbody>
+                  ${rows.map(r => `
+                    <tr>
+                      <td>${r[0]}</td>
+                      ${r.slice(1).map((val, cIdx) => `<td style="${appState.trigHighlightCol === cIdx ? 'background: var(--tertiary-container); font-weight: 700;' : ''}">${val}</td>`).join('')}
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      }
+
+      stage.innerHTML = `
+        <div class="formula-head">
+          <div>
+            <span class="figure-label">Chapter ${String(ch.num).padStart(2, '0')} · Revision Sheet</span>
+            <h3 style="font-size: var(--headline-size); margin-top: var(--space-xs);">${escapeHtml(ch.name)}</h3>
+            <p class="formula-note" style="margin-top: var(--space-xs);">${ch.summary}</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" onclick="jumpToChapterQuestions('${ch.id}')">Practise ${qCount} Solved Questions &rarr;</button>
+        </div>
+        <div class="formula-cards">
+          ${ch.formulas.map(f => `
+            <div class="formula-item">
+              <span class="formula-name">${f.name}</span>
+              <div class="formula-math">${f.math}</div>
+              <p class="formula-note">${f.note}</p>
+            </div>
+          `).join('')}
+        </div>
+        ${extraHtml}
+      `;
+    }
+
+    // =========================================================================
+    // 7. QUESTION BANK FILTERS & RENDERING
+    // =========================================================================
+    function toggleYearFilter(y) {
+      const idx = appState.years.indexOf(y);
+      if (idx === -1) appState.years.push(y);
+      else appState.years.splice(idx, 1);
+      renderFilterChips();
+      renderQuestions();
+      persistState();
+    }
+
+    function toggleMarksFilter(m) {
+      const idx = appState.marks.indexOf(m);
+      if (idx === -1) appState.marks.push(m);
+      else appState.marks.splice(idx, 1);
+      renderFilterChips();
+      renderQuestions();
+      persistState();
+    }
+
+    function toggleChapterFilter(chId) {
+      const idx = appState.chapters.indexOf(chId);
+      if (idx === -1) appState.chapters.push(chId);
+      else appState.chapters.splice(idx, 1);
+      renderFilterChips();
+      renderQuestions();
+      persistState();
+    }
+
+    function setSearchQuery(val) {
+      appState.search = val.trim().toLowerCase();
+      renderQuestions();
+    }
+
+    function setStatusFilter(val) {
+      appState.statusFilter = val;
+      renderQuestions();
+    }
+
+    function clearAllFilters() {
+      appState.years = [];
+      appState.marks = [];
+      appState.chapters = [];
+      appState.search = '';
+      appState.statusFilter = 'all';
+      const searchEl = document.getElementById('q-search');
+      const statusEl = document.getElementById('q-status-filter');
+      if (searchEl) searchEl.value = '';
+      if (statusEl) statusEl.value = 'all';
+      renderFilterChips();
+      renderQuestions();
+      persistState();
+    }
+
+    function renderFilterChips() {
+      const yWrap = document.getElementById('year-filter-chips');
+      if (yWrap) {
+        yWrap.innerHTML = YEARS.map(y => {
+          const sel = appState.years.includes(y) ? 'is-selected' : '';
+          return `<button type="button" class="chip ${sel}" onclick="toggleYearFilter(${y})">${y}</button>`;
+        }).join('');
+      }
+
+      const mWrap = document.getElementById('marks-filter-chips');
+      if (mWrap) {
+        mWrap.innerHTML = MARK_TYPES.map(m => {
+          const sel = appState.marks.includes(m.value) ? 'is-selected' : '';
+          return `<button type="button" class="chip chip-gold ${sel}" onclick="toggleMarksFilter(${m.value})">${m.label}</button>`;
+        }).join('');
+      }
+
+      const cWrap = document.getElementById('chapter-filter-chips');
+      if (cWrap) {
+        cWrap.innerHTML = CHAPTERS.map(ch => {
+          const sel = appState.chapters.includes(ch.id) ? 'is-selected' : '';
+          return `<button type="button" class="chip ${sel}" onclick="toggleChapterFilter('${ch.id}')">${String(ch.num).padStart(2, '0')}. ${escapeHtml(ch.name)}</button>`;
+        }).join('');
+      }
+    }
+
+    function getFilteredQuestions() {
+      return QUESTIONS.filter(item => {
+        if (appState.years.length > 0 && !appState.years.includes(item.year)) return false;
+        if (appState.marks.length > 0 && !appState.marks.includes(item.marks)) return false;
+        if (appState.chapters.length > 0 && !appState.chapters.includes(item.ch)) return false;
+        const isRev = appState.revisedIds.includes(item.id);
+        if (appState.statusFilter === 'revised' && !isRev) return false;
+        if (appState.statusFilter === 'unrevised' && isRev) return false;
+        if (appState.search) {
+          const chObj = CHAPTERS.find(c => c.id === item.ch);
+          const hay = (item.q + ' ' + item.final + ' ' + item.steps.join(' ') + ' ' + (chObj ? chObj.name : '')).toLowerCase();
+          if (!hay.includes(appState.search)) return false;
+        }
+        return true;
+      });
+    }
+
+    function selectMcqOption(qId, optIdx) {
+      appState.mcqSelections[qId] = optIdx;
+      renderQuestions();
+      persistState();
+    }
+
+    function toggleSolution(qId) {
+      const idx = appState.openSolutionIds.indexOf(qId);
+      if (idx === -1) appState.openSolutionIds.push(qId);
+      else appState.openSolutionIds.splice(idx, 1);
+      renderQuestions();
+    }
+
+    function toggleAllVisibleSolutions(open) {
+      const visible = getFilteredQuestions().map(q => q.id);
+      if (open) {
+        visible.forEach(id => {
+          if (!appState.openSolutionIds.includes(id)) appState.openSolutionIds.push(id);
+        });
+      } else {
+        appState.openSolutionIds = appState.openSolutionIds.filter(id => !visible.includes(id));
+      }
+      renderQuestions();
+    }
+
+    function toggleRevised(qId) {
+      const idx = appState.revisedIds.indexOf(qId);
+      if (idx === -1) appState.revisedIds.push(qId);
+      else appState.revisedIds.splice(idx, 1);
+      renderOverview();
+      renderQuestions();
+      persistState();
+    }
+
+    function handleResetProgress(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = 'Click again to confirm reset';
+        setTimeout(() => {
+          if (btn.dataset.armed === 'true') {
+            btn.dataset.armed = 'false';
+            btn.textContent = 'Reset Progress';
+          }
+        }, 4000);
+        return;
+      }
+      btn.dataset.armed = 'false';
+      btn.textContent = 'Reset Progress';
+      appState.revisedIds = [];
+      appState.mcqSelections = {};
+      renderOverview();
+      renderQuestions();
+      persistState();
+    }
+
+    function renderQuestions() {
+      const container = document.getElementById('question-list');
+      const countLabel = document.getElementById('results-count-label');
+      if (!container) return;
+
+      const list = getFilteredQuestions();
+      if (countLabel) {
+        countLabel.textContent = `SHOWING ${list.length} OF ${QUESTIONS.length} SOLVED QUESTIONS`;
+      }
+
+      if (list.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <h3>No matching questions found</h3>
+            <p class="formula-note">Your current combination of exam years, chapters, marks, or search terms returned 0 questions.</p>
+            <button type="button" class="btn btn-primary" onclick="clearAllFilters()">Reset All Filters</button>
+          </div>
+        `;
+        return;
+      }
+
+      const letters = ['a', 'b', 'c', 'd'];
+      container.innerHTML = list.map((item, idx) => {
+        const chObj = CHAPTERS.find(c => c.id === item.ch);
+        const chName = chObj ? `Ch ${chObj.num}: ${chObj.name}` : item.ch;
+        const isOpen = appState.openSolutionIds.includes(item.id);
+        const isRev = appState.revisedIds.includes(item.id);
+        const chosen = appState.mcqSelections[item.id];
+        const markLabel = item.marks === 4 ? '4 Marks · Case Study' : (item.marks === 1 ? '1 Mark · MCQ' : `${item.marks} Marks`);
+
+        let optsHtml = '';
+        if (item.opts && item.opts.length) {
+          optsHtml = `
+            <div class="mcq-options">
+              ${item.opts.map((opt, oIdx) => {
+                let cls = '';
+                if (chosen !== undefined) {
+                  if (oIdx === item.ans) cls = 'is-correct';
+                  else if (oIdx === chosen) cls = 'is-wrong';
+                }
+                return `
+                  <button type="button" class="mcq-opt ${cls}" onclick="selectMcqOption('${item.id}', ${oIdx})">
+                    <span class="opt-key">(${letters[oIdx]})</span>
+                    <span>${opt}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          `;
+        }
+
+        return `
+          <div class="q-card-wrap">
+            <article class="q-card ${isRev ? 'is-revised' : ''}">
+              <div class="q-meta">
+                <div class="q-badges">
+                  <span class="badge badge-year">${item.year}</span>
+                  <span class="badge badge-marks">${markLabel}</span>
+                  <span class="badge badge-ch">${escapeHtml(chName)}</span>
+                </div>
+                <span class="dossier-meta">#${String(idx + 1).padStart(3, '0')}</span>
+              </div>
+
+              <div class="q-stem">${item.q}</div>
+              ${optsHtml}
+
+              <div class="q-actions">
+                <button type="button" class="btn btn-sm ${isOpen ? 'btn-primary' : ''}" onclick="toggleSolution('${item.id}')" aria-expanded="${isOpen}">
+                  ${isOpen ? 'Hide Step-by-Step Solution' : 'Show Step-by-Step Solution'}
+                </button>
+                <button type="button" class="btn btn-sm revise-btn ${isRev ? 'is-done' : ''}" onclick="toggleRevised('${item.id}')">
+                  ${isRev ? '&#10003; Marked Revised' : 'Mark as Revised'}
+                </button>
+              </div>
+
+              <div class="solution-drawer ${isOpen ? 'is-open' : ''}">
+                <div class="sol-heading">Step-by-Step Algebraic Solution</div>
+                <ol class="sol-steps">
+                  ${item.steps.map(s => `<li>${s}</li>`).join('')}
+                </ol>
+                <div class="sol-answer">Final Answer: ${item.final}</div>
+              </div>
+            </article>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // =========================================================================
+    // 8. INITIALISATION & SHIM HYDRATION
+    // =========================================================================
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === 'object') {
+            if (saved.theme) appState.theme = saved.theme;
+            if (saved.activeFormulaCh) appState.activeFormulaCh = saved.activeFormulaCh;
+            if (Array.isArray(saved.revisedIds)) appState.revisedIds = saved.revisedIds;
+            if (saved.mcqSelections && typeof saved.mcqSelections === 'object') appState.mcqSelections = saved.mcqSelections;
+            if (Array.isArray(saved.years)) appState.years = saved.years;
+            if (Array.isArray(saved.marks)) appState.marks = saved.marks;
+            if (Array.isArray(saved.chapters)) appState.chapters = saved.chapters;
+          }
+        } catch (e) { /* use defaults */ }
+      }
+
+      applyTheme(appState.theme);
+      renderOverview();
+      renderFormulaSidebar();
+      renderFormulaStage();
+      renderFilterChips();
+      renderQuestions();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
